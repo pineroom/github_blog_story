@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-11-29 08:01:14
+Removed duplicates (today): 2
+Removed duplicates (7 days): 26
+
+[AI]
+1. AI研究所は世界的な大混乱を引き起こす可能性のある「爆弾」の暴露を黙って見ていると専門家が信じている - ガーディアン紙
+   原題: AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 05:00:00 GMT
+
+2. AIデータセンターブームで全米の建設労働力に負担 - CNBC
+   原題: AI data center boom strains construction labor across the U.S. - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 14:00:01 GMT
+
+3. AI チップとは何ですか? Nvidia の何が特別なのでしょうか? - PBS
+   原題: What are AI chips, and what's so special about Nvidia's? - PBS
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 21:27:08 GMT
+
+4. レオポルド・アッシェンブレナー氏の漏洩した投資家への手紙からの最もワイルドな AI 予測 5 つ - Business Insider
+   原題: The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter - Business Insider
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 21:11:00 GMT
+
+5. アントロピック氏はクロードが「仕事を妨害するように訓練されている」と否定 - TechCrunch
+   原題: Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 20:45:00 GMT
+
+
+[CarPlay]
+1. CarPlay が役立つ 5 つの素晴らしいこと - Engadget
+   原題: 5 Cool Things CarPlay Could Be Useful For - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 13:45:00 GMT
+
+2. Tesla の 2026 年ホリデー アップデート: 今年のクリスマスに期待すること - Tesla アプリではない
+   原題: Tesla's 2026 Holiday Update: What to Expect This Christmas - Not a Tesla App
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 26 Nov 2026 16:36:00 GMT
+
+3. iOS 27はGoogleマップとWazeによるCarPlay体験を台無しにする可能性がある - Engadget
+   原題: iOS 27 Could Be Messing Up Your CarPlay Experience With Google Maps And Waze - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 14:30:00 GMT
+
+4. iPhone をアップデートすると CarPlay エクスペリエンスが向上する理由 - Engadget
+   原題: Why Updating Your iPhone Can Improve Your CarPlay Experience - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 16:00:00 GMT
+
+5. Google マップが CarPlay に Gemini AI を導入 - InsideEVs
+   原題: Google Maps Is Getting Gemini AI In CarPlay - InsideEVs
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 02:15:56 GMT
+
+
+[Android Auto]
+1. Android Auto の壁紙を変更する方法 - How-To Geek
+   原題: How to change the wallpaper on Android Auto - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 27 Nov 2026 11:30:15 GMT
+
+2. Googleマップの代わりに使えるAndroidオートナビゲーションアプリ5選 - Engadget
+   原題: 5 Android Auto Navigation Apps You Could Be Using Instead Of Google Maps - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 19:15:00 GMT
+
+3. 最初の Android Auto 18.3 がダウンロード可能になり、大きな変更が予定されています - autoevolution
+   原題: The First Android Auto 18.3 Is Now Available for Download, Big Changes Coming - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 15:44:15 GMT
+
+4. Morphe v2.4.0 が Google に勝って YouTube 動画を Android Auto 画面に表示 - Android Authority
+   原題: Morphe v2.4.0 beats Google to bringing YouTube videos to your Android Auto screen - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 27 Nov 2026 08:50:00 GMT
+
+5. Android Auto には Android 11 以降が必要です – 互換性を確認してください - ZDNET
+   原題: Android Auto requires Android 11 or higher now – check your compatibility - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 09 Nov 2026 08:00:00 GMT
+
+
+[Arduino]
+1. Moxi: 感じて動くコンパニオン ロボット - Hackster.io
+   原題: Moxi: The Companion Robot That Feels and Moves - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 19:57:54 GMT
+
+2. Arduino の新しいボードは Raspberry Pi と ESP32 を目指していますが、タイミングが最悪です - MakeUseOf
+   原題: Arduino’s new board wants to be a Raspberry Pi and an ESP32, but the timing is awful - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Sep 2026 07:00:00 GMT
+
+3. nRF54L15 (Zephyr ベース) 用の Arduino コア - Adafruit
+   原題: An Arduino core for nRF54L15 (Zephyr-based) - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 17 Feb 2026 08:00:00 GMT
+
+4. Arduino UNO Q ボード: 次世代エッジ AI のデュアルブレイン パワーを解き明かす - クアルコム
+   原題: The Arduino UNO Q Board: Unpack the Dual-Brain Power for Next-Gen Edge AI - Qualcomm
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 10 May 2026 07:00:00 GMT
+
+5. Arduino UNOを使用したBluetooth超音波距離計 - Hackster.io
+   原題: Bluetooth Ultrasonic Distance Meter with Arduino UNO - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 22 Nov 2026 08:00:00 GMT
