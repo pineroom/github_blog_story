@@ -1,0 +1,101 @@
+Searcher Daily Report
+Generated at: 2026-11-30 09:10:57
+Removed duplicates (today): 1
+Removed duplicates (7 days): 25
+
+[AI]
+1. A.I.彼の僚友は - ニューヨーク・タイムズ
+   原題: A.I. Is His Wingman - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 12:16:33 GMT
+
+2. 私はミューズ マフィアに加わりました。しかし、メタの新しい AI アシスタントは基本的にはみかじめ料です。エミリー・ベル - ガーディアン紙
+   原題: I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 13:00:00 GMT
+
+3. 中国-米国米政府がチップへのアクセスを取り締まる中、AI格差は拡大する可能性 - CNBC
+   原題: China-U.S. AI gap could widen as Washington cracks down on chip access - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 23:03:44 GMT
+
+4. イラン、AI生成ビデオで米国ハイテク企業を脅す - FOXニュース
+   原題: Iran threatens US tech companies in AI-generated video - Fox News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 23:51:09 GMT
+
+5. なぜエヌビディア (NVDA) は 440 億ドルの宇宙 AI 開発に関わっているのでしょうか? - Yahooファイナンス
+   原題: Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build? - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 14:05:56 GMT
+
+
+[CarPlay]
+1. CarPlay で車のパフォーマンスを監視するのは思ったよりも簡単です - Engadget
+   原題: Monitoring Your Car's Performance With CarPlay Is Easier Than You Think - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 14:00:00 GMT
+
+2. BMWがCarPlay Ultraをサポートしていない理由は次のとおりです - 9to5Mac
+   原題: Here's why BMW isn't supporting CarPlay Ultra - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 23:42:00 GMT
+
+3. BMW、データを社内に保管したいため Apple CarPlay Ultra にノーを表明 - bmwblog
+   原題: BMW Says No To Apple CarPlay Ultra Because It Wants To Keep The Data In-House - bmwblog
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 18:08:26 GMT
+
+4. Genius が iPhone Duo を CarPlay 画面に変え、iPhone に CarPlay モードが必要であることを証明 - autoevolution
+   原題: Genius Turns iPhone Duo Into a CarPlay Screen, Proving iPhones Need a CarPlay Mode - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 22:50:01 GMT
+
+5. iOS 27 MiniPlayer が CarPlay ユーザーにとって大きな変革をもたらす理由 - Engadget
+   原題: Why The iOS 27 MiniPlayer Is A Game Changer For CarPlay Users - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 21:45:00 GMT
+
+
+[Android Auto]
+1. 初日からインストールしたい 4 つの Android Auto アプリが Play ストアに存在しない - XDA
+   原題: 4 Android Auto apps I'd install on day one, and none of them exist on the Play Store - XDA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 23:00:20 GMT
+
+2. Android Auto でスピードカメラに関する警告を受け取る方法 - Engadget
+   原題: How To Get Warnings About Speed Cameras In Android Auto - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 22:30:00 GMT
+
+3. Android Auto にデスクでの 2 番目の仕事を与えてみた - How-To Geek
+   原題: I gave Android Auto a second job at my desk - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 19:00:15 GMT
+
+
+[Arduino]
+1. アーティスト向けのエレクトロニクスと Arduino マイクロコントローラー | 2026 年 10 月 1 日から 11 月 19 日まで |午後6時30分～午後9時30分 |継続教育 |ビジュアルアーツスクール | SVA NYC - スクール オブ ビジュアル アーツ | SVA
+   原題: Electronics and Arduino Microcontroller for Artists | Oct 1 - Nov 19, 2026 | 6:30-9:30 PM | Continuing Education | School of Visual Arts | SVA NYC - School of Visual Arts | SVA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 27 Jul 2026 18:08:35 GMT
+
+2. 物理的およびデジタル的な相互作用を通じて Arduino を学習するための進歩的な拡張現実フレームワーク - Nature
+   原題: A progressive augmented reality framework for learning Arduino through physical and digital interaction - Nature
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 03 Aug 2026 07:00:00 GMT
+
+3. Arduino UNO Q が DOGZILLA S2 に AI 頭脳を与える - Hackster.io
+   原題: Arduino UNO Q Gives DOGZILLA S2 an AI Brain - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 01 Oct 2026 15:02:51 GMT
+
+4. 新しい VENTUNO Q ボードにより、Arduino はロボット開発を容易にしたいと考えています - The Robot Report
+   原題: With the new VENTUNO Q board, Arduino hopes to make robotics development easier - The Robot Report
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Sep 2026 07:00:00 GMT
+
+5. Arduino VENTUNO Q: あなたを含むすべての人のための物理 AI! - 電子工学ジャーナル
+   原題: Arduino VENTUNO Q: Physical AI for All, Including You! - Electronic Engineering Journal
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Sep 2026 07:00:00 GMT
