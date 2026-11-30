@@ -1,0 +1,86 @@
+Searcher Daily Report
+Generated at: 2026-12-01 08:00:50
+Removed duplicates (today): 1
+Removed duplicates (7 days): 33
+
+[AI]
+1. AmodeiがAI抑制を求める中、Anthropicがデビュー以来初めて100ドルを超える - CNBC
+   原題: Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 15:32:21 GMT
+
+2. AI支援デモが大量発生する中、Valveが次回のSteam Next Festを中止 - Ars Technica
+   原題: Valve cancels its next Steam Next Fest amid a glut of AI-aided demos - Ars Technica
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 22:19:21 GMT
+
+3. 自分の子供にAIのおもちゃを買いますか? - NBCニュース
+   原題: Would you buy AI toys for your kids? - NBC News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 22:33:08 GMT
+
+4. 独占: AI サイバー攻撃を標的とする新しい FBI プログラム - Axios
+   原題: Exclusive: New FBI program targets AI cyberattacks - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 22:37:34 GMT
+
+5. ウォール街はAIの影響で3か月連続で地盤を失う貿易の解明 - ニューヨーク・タイムズ
+   原題: Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 11:33:37 GMT
+
+
+[CarPlay]
+1. Amazon、休日のロードトリップ向けワイヤレス CarPlay & Android Auto アダプターを 52 ドル値下げ - MLive.com
+   原題: Amazon slashed $52 off the wireless CarPlay & Android Auto adapter meant for holiday road trips - MLive.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 22:35:00 GMT
+
+2. BMWがApple CarPlay Ultraを使用しない理由 - BGR
+   原題: The Reason Why BMW Won't Use Apple CarPlay Ultra - BGR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 21:47:00 GMT
+
+3. フォルクスワーゲンがApple CarPlayの欠陥を隠していたと集団訴訟で主張 - トップ集団訴訟
+   原題: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 16:23:40 GMT
+
+
+[Android Auto]
+1. このオープンソースの Android Auto アプリは、不気味な追跡なしで Google マップの交通情報を提供します - Android Police
+   原題: This open source Android Auto app gives me Google Maps traffic without the creepy tracking - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 11:29:10 GMT
+
+2. 運転を開始すると変更できない 5 つの Android Auto 設定 - MakeUseOf
+   原題: 5 Android Auto settings you can't change once you start driving - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 20:01:17 GMT
+
+
+[Arduino]
+1. Arduino キーパッド パスワード ロック システム - Hackster.io
+   原題: Arduino Keypad Password Lock System - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 15:20:03 GMT
+
+2. マートルビーチに新しいハンバーガーとフライドポテトのレストランがオープンします。 100%グルテンフリーになる - マートルビーチ・サン・ニュース
+   原題: New burger and fry restaurant coming to Myrtle Beach. It will be 100% gluten-free - Myrtle Beach Sun News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 19:00:00 GMT
+
+3. TinyJSON、ヒープ割り当てのないヘッダーのみの小型の JSON リーダーおよびライター - Adafruit
+   原題: TinyJSON, a small, header-only JSON reader and writer with no heap allocations - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 16:23:21 GMT
+
+4. ロータリー電話に新たな使命を与える - Hackster.io
+   原題: Giving Rotary Phones a New Calling - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 16:11:16 GMT
+
+5. ULN2003AN 360° 電動ターンテーブル - Hackster.io
+   原題: ULN2003AN 360° Motorized Turntable - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 15:19:13 GMT
