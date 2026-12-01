@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-12-02 08:00:58
+Removed duplicates (today): 0
+Removed duplicates (7 days): 22
+
+[AI]
+1. 中国の取り締まりが迫る中、Amazonが無差別AIモデルを公開 - CNBC
+   原題: Amazon releases open-weight AI model as potential China crackdown looms - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 17:45:01 GMT
+
+2. Amazon AWS CEO、AIチップについて「棚上げにしておくわけにはいかない」 - Yahoo Finance
+   原題: Amazon AWS CEO on AI chips: 'We can't keep them on the shelf' - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 21:46:32 GMT
+
+3. Amazon Ergo の紹介: 高速でコスト効率の高いオープンウェイト モデル - Amazon について
+   原題: Introducing Amazon Ergo: A fast, cost-effective open-weights model - About Amazon
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 17:45:05 GMT
+
+4. 傷ついたAI貿易が安定、ウォール街は上昇して終了 - ロイター
+   原題: Wall St ends higher as bruised AI trade steadies - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 21:25:17 GMT
+
+5. Googleはウォール街が無視できないAI問題を抱えている：信用リスクの上昇と利益予測の低下 - Yahoo Finance
+   原題: Google has an AI problem Wall Street can't ignore: Rising credit risk and falling profit estimates - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 15:05:42 GMT
+
+
+[CarPlay]
+1. CarPlay は最近リリースされた 5 つのアプリで勢いを増している - 9to5Mac
+   原題: CarPlay gets a boost from five recent app launches - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 21:33:00 GMT
+
+2. CarPlay の Gemini が私の無駄な運転時間を仕事の時間に変えてくれました - Android Police
+   原題: Gemini on CarPlay turned my dead driving time into work time - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 22:00:10 GMT
+
+3. BMW、車両データのプライバシーに関して Apple CarPlay Ultra を無視 - Notebookcheck
+   原題: BMW skips Apple CarPlay Ultra over vehicle data privacy - Notebookcheck
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 17:38:00 GMT
+
+4. Apple CarPlay が Meta の Facebook Messenger アプリをサポート - 9to5Mac
+   原題: Apple CarPlay now supports Meta’s Facebook Messenger app - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 17:18:00 GMT
+
+5. FacebookメッセンジャーがApple CarPlayで動作するようになりました - ガジェットレビュー
+   原題: Facebook Messenger Now Works With Apple CarPlay - Gadget Review
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 19:27:41 GMT
+
+
+[Android Auto]
+1. Galaxy S26 は同じ AI を実行しているにもかかわらず、Google の Android Auto Gemini 特典は Pixel のみ - Android Police
+   原題: Google's Android Auto Gemini perk is Pixel-only, even though Galaxy S26 runs the same AI - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 22:53:10 GMT
+
+2. 12 月の Android Drop により、より多くの携帯電話でのタップして共有、Android Auto でのハンズフリー Gmail、および 3D 絵文字が実現 - Chrome Unboxed
+   原題: December Android Drop brings tap-to-share to more phones, hands-free Gmail on Android Auto, and 3D emoji - Chrome Unboxed
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 19:00:00 GMT
+
+3. Android Auto 18.3 には、更新された Google マップ速度計、新機能 - autoevolution が含まれています
+   原題: Android Auto 18.3 Includes an Updated Google Maps Speedometer, New Feature - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 03:30:02 GMT
+
+4. Android Auto 上の Gemini で、長いメールを要約したり、メッセージにスターを付けたり、イベントのスケジュールを変更したりできるようになりました - Android Authority
+   原題: Gemini on Android Auto can now summarize long emails, star messages, and reschedule events - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 19:00:00 GMT
+
+5. 次回のドライブで気づく Android Auto 18.2 の 4 つの変更点 - How-To Geek
+   原題: 4 things Android Auto 18.2 is changing that you'll notice on your next drive - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 21:30:15 GMT
+
+
+[Arduino]
+1. AI と Arduino でジープ ECU を読み取る - Hackaday
+   原題: Reading Jeep ECUs With AI And Arduino - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 06:00:00 GMT
+
+2. Arduino UNO Q は真新しい公式エンクロージャの形で少し保護されます - Hackster.io
+   原題: The Arduino UNO Q Gets a Little Protection, in the Form of a Brand-New Official Enclosure - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 14:26:46 GMT
+
+3. Arduino が産業オートメーション向けの新しい Nano ボード バージョンを追加 - 回路のすべて
+   原題: Arduino Adds New Nano Board Version for Industrial Automation - All About Circuits
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 08:00:00 GMT
+
+4. Arduino Cloud MCP - Howl.Link を使用して AI で IoT プロジェクトを構築および管理する
+   原題: Build and manage IoT projects with AI using the Arduino Cloud MCP - Howl.Link
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 15:34:47 GMT
+
+5. ESP32、Raspberry Pi、Arduino プロジェクトを計画する新しい方法である XDB Maker の紹介 - XDA
+   原題: Introducing XDB Maker, a new way to plan your ESP32, Raspberry Pi, and Arduino projects - XDA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 20:08:02 GMT
