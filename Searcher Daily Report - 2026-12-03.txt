@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-12-03 09:10:54
+Removed duplicates (today): 0
+Removed duplicates (7 days): 26
+
+[AI]
+1. ゴールドマン・サックスはAIが米国人の雇用を奪う最初の兆候を認識している - Yahoo Finance
+   原題: Goldman Sachs is seeing the first signs of AI taking American jobs - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 19:14:38 GMT
+
+2. バーニー・サンダース上院議員、AIは「国家非常事態」だと宣言 - Yahoo Finance
+   原題: Sen. Bernie Sanders declares AI a 'national emergency' - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 19:19:28 GMT
+
+3. バーニー・サンダース氏、米上院演説でAI「国家非常事態」を宣言 - ガーディアン紙
+   原題: Bernie Sanders declares AI ‘national emergency’ in US Senate speech - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 18:50:00 GMT
+
+4. スクープ：バーニー・サンダース上院議員は水曜日、上院議場でAIを国家非常事態と宣言する予定 - Axios
+   原題: Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 10:08:38 GMT
+
+5. スタートアップが AI と BMW のデザインを車椅子に導入 - Axios
+   原題: A startup is bringing AI and BMW design to wheelchairs - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 23:48:45 GMT
+
+
+[CarPlay]
+1. Facebook、CarPlayにメッセンジャーサポートを追加 - Engadget
+   原題: Facebook Adds Messenger Support To CarPlay - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 14:13:02 GMT
+
+2. WhatsApp からほぼ 9 年後、Facebook Messenger がついに CarPlay と連携 - MakeUseOf
+   原題: Facebook Messenger finally works with CarPlay, nearly nine years after WhatsApp did - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 18:07:23 GMT
+
+3. FacebookメッセンジャーがApple CarPlayで動作するようになりました - MacRumors
+   原題: Facebook Messenger Now Works With Apple CarPlay - MacRumors
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 11:51:17 GMT
+
+4. Facebook メッセンジャーが Apple CarPlay で利用可能になりました - Mashable
+   原題: Facebook Messenger is now available on Apple CarPlay - Mashable
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 22:29:27 GMT
+
+5. 休日の通勤を促進する 5 つの強力な新しい Apple CarPlay アプリがリリースされました - Pocket-lint
+   原題: 5 powerful new Apple CarPlay apps just launched to boost your holiday commute - Pocket-lint
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 20:15:34 GMT
+
+
+[Android Auto]
+1. Gemini for Android Auto アップデートにより、概要、スケジュール変更などのための Gmail 統合が追加 - 9to5Google
+   原題: Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 12:30:00 GMT
+
+2. 今後のドライブで気づくであろう、Android Auto の 4 つの変更点 - How-To Geek
+   原題: 4 things Android Auto is changing that you'll notice on your future drives - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 21:30:15 GMT
+
+3. Android の 12 月ドロップは実用的かつクリエイティブなアップデートを提供 - ExtremeTech
+   原題: Android’s December Drop Offers Both Practical and Creative Updates - ExtremeTech
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 18:45:38 GMT
+
+4. Android の 12 月のアップデートで Gboard、Android Auto、写真が大幅にアップグレード - How-To Geek
+   原題: Android's December update brings big upgrades to Gboard, Android Auto, and Photos - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 19:00:15 GMT
+
+5. 1 タップの Android Auto ショートカットで音楽が再生され、ナビゲーションが開始され、ETA にテキスト メッセージが送信されます - Android Police
+   原題: My 1-tap Android Auto shortcut plays music, starts navigation, and texts my ETA - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 16:00:11 GMT
+
+
+[Arduino]
+1. 監視なしでバードウォッチング - Hackster.io
+   原題: Birdwatching Without the Watching - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 11:20:44 GMT
+
+2. Arduino Nano ファミリーが XL になりました - Adafruit
+   原題: The Arduino Nano family is now XL - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 11 Nov 2026 08:00:00 GMT
+
+3. ジェラルド S. アルドゥイーノの死亡記事 (2026) - イリノイ州ウィートン - ハルトグレン葬儀場および火葬センター - ウィートン - レガシーの死亡記事
+   原題: Gerald S. Arduino Obituary (2026) - Wheaton, IL - Hultgren Funeral Home and Cremation Center - Wheaton - Legacy obituary
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 08 Oct 2026 07:00:00 GMT
+
+4. Arduino Uno でグリッドを追跡する - ハッカデイ
+   原題: Follow The Grid With An Arduino Uno - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 16 Nov 2026 08:00:00 GMT
+
+5. PiZZa: Raspberry Pi Zero 2 W 上の Arduino - Adafruit
+   原題: PiZZa: Arduino on the Raspberry Pi Zero 2 W - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 01 Jul 2026 07:00:00 GMT
