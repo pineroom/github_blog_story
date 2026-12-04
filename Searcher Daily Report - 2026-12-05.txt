@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-12-05 08:01:19
+Removed duplicates (today): 0
+Removed duplicates (7 days): 27
+
+[AI]
+1. Nvidia株急落、進行中のAI懸念で米国市場も下落 - BBC
+   原題: Nvidia shares tumble and US markets slide on ongoing AI concerns - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 18:33:59 GMT
+
+2. OpenAIの成長不安でAI株は下落。さらに、Salesforce の最新情報 - CNBC
+   原題: AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 19:49:21 GMT
+
+3. エヌビディアや他のAI株の急落でウォール街の今週の上昇分が帳消しに - ロサンゼルス・タイムズ
+   原題: Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - Los Angeles Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 22:02:00 GMT
+
+4. 独占 | OpenAI、年末の増収で社内目標を達成 - WSJ
+   原題: Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 01:58:00 GMT
+
+5. YouTube、AI生成音楽を取り締まる - Axios
+   原題: YouTube cracks down on AI-generated music - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 21:48:15 GMT
+
+
+[CarPlay]
+1. iOS 27はApple CarPlayに革新的な機能を追加 - SlashGear
+   原題: iOS 27 Adds A Game-Changing Feature To Apple CarPlay - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 17:45:00 GMT
+
+2. Apple CarPlay がさらに便利になりました – あなたのドライブを変えることができる最近リリースされた 5 つのアプリをご紹介します - スタッフ
+   原題: Apple CarPlay is getting even more useful – here are five recent app releases that can transform your drive - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 19:24:29 GMT
+
+3. マスク氏、テスラ向けのCarPlay風の携帯電話プロジェクトを示唆 - InsideEVs
+   原題: Musk Hints At CarPlay-Like Phone Projection For Teslas - InsideEVs
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 21:56:00 GMT
+
+4. CarPlay が珍しいカテゴリの新しいアプリを獲得 - 9to5Mac
+   原題: CarPlay gains a new app in an uncommon category - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 20:26:00 GMT
+
+5. これら 6 つのトリックで Apple CarPlay を大幅に改善しました - MakeUseOf
+   原題: I've made Apple CarPlay much better with these 6 tricks - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 16:30:19 GMT
+
+
+[Android Auto]
+1. YouTube がついに Android Auto 向けの展開を開始 - 9to5Google
+   原題: YouTube finally starts rolling out for Android Auto - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 14:50:00 GMT
+
+2. 次世代の Android を車内で使って、もっと楽しく、もっと楽しく - blog.google
+   原題: Do more and have more fun with the next generation of Android in the car - blog.google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 12 May 2026 07:00:00 GMT
+
+3. Android Auto についに YouTube が追加されましたが、運転中に視聴しないでください - How-To Geek
+   原題: Android Auto finally gets YouTube, but don't try watching while driving - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 19:20:39 GMT
+
+4. YouTube がついに正式に Android Auto に登場、これ以上の回避策は必要ありません - Pocket-lint
+   原題: YouTube is finally, officially coming to Android Auto, no more workarounds needed - Pocket-lint
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 21:42:29 GMT
+
+5. 公式 YouTube アプリが Android Auto で展開開始 - Android Authority
+   原題: Official YouTube app begins rolling out on Android Auto - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 19:09:00 GMT
+
+
+[Arduino]
+1. CalmPulse: オフライン エッジ LLM レスキュー コンパニオン - Hackster.io
+   原題: CalmPulse: Offline Edge-LLM Rescue Companion - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 16:33:20 GMT
+
+2. DIY: フォルクスワーゲン ヴェント用 Arduino CANbus ステアリング コントロール デコーダ - Team-BHP
+   原題: DIY: Arduino CANbus steering control decoder for Volkswagen Vento - Team-BHP
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 12:30:00 GMT
+
+3. 路上のエスプレッソ: Victoria Arduino がアブダビのコルナゴで 22:22 に参加 - Comunicaffe International
+   原題: Espresso on the Road: Victoria Arduino Joins 22:22 at Colnago, Abu Dhabi - Comunicaffe International
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 23:50:34 GMT
+
+4. KiwisIoT を使用した IoT ベースの家畜モニタリング - Hackster.io
+   原題: IoT-Based Livestock Monitoring Using KiwisIoT - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 12:23:54 GMT
+
+5. Arduino と Python を使用したスマートな商品カウンター - Adafruit
+   原題: A smart product counter with Arduino & Python - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 18 Nov 2026 08:00:00 GMT
