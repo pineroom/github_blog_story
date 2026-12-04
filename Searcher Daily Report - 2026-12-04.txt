@@ -1,0 +1,96 @@
+Searcher Daily Report
+Generated at: 2026-12-04 09:10:48
+Removed duplicates (today): 1
+Removed duplicates (7 days): 33
+
+[AI]
+1. Amazon、Anthropic、GoogleなどがAI懸念を理由に暗号化のアップデートを要請 - ニューヨーク・タイムズ
+   原題: Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 20:29:08 GMT
+
+2. Nvidiaのフアン氏、上院委員会のグリルでチップが中国に密輸されたと発言 - BBC
+   原題: Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 23:02:31 GMT
+
+3. ライブ最新情報：AIチップの中国への転用疑惑で上院議員らがNVIDIA CEOのジェンスン・ファンを非難 - NBCニュース
+   原題: Live updates: Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China - NBC News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 23:55:40 GMT
+
+4. Amazonの無差別AIデビュー、NvidiaのNemotronアップデートで米国の開発者誘致に注目 - CNBC
+   原題: Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 23:53:46 GMT
+
+5. AI暗号技術のブレークスルーでビットコイン破滅の懸念が高まる - WSJ
+   原題: AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 13:22:00 GMT
+
+
+[CarPlay]
+1. EVPlay により Escalade IQ で Apple CarPlay が有効になりましたが、完全な修正ではありませんでした - MotorTrend
+   原題: EVPlay Enabled Apple CarPlay on Our Escalade IQ, But It’s Not a Perfect Fix - MotorTrend
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 14:09:23 GMT
+
+2. Apple CarPlay で Siri AI を使用する方法 – とそれを使ってできる 6 つのこと - ZDNET
+   原題: How to use Siri AI in Apple CarPlay – and 6 things you can do with it - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 18:28:19 GMT
+
+3. Facebook メッセンジャーが Apple CarPlay に登場: チャットと通話の仕組み - TechRepublic
+   原題: Facebook Messenger Comes to Apple CarPlay: How Chats and Calls Work - TechRepublic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 20:21:26 GMT
+
+4. BMWはCarPlay Ultraを除外するが、ボタンは復活する可能性がある - Carsales
+   原題: BMW rules out CarPlay Ultra but buttons could return - Carsales
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 14 Nov 2026 08:00:00 GMT
+
+5. BMW、CarPlay Ultraの拒否を強化 - SlashGear
+   原題: BMW Is Doubling Down On Its Rejection Of CarPlay Ultra - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 17:45:00 GMT
+
+
+[Android Auto]
+1. この無料アプリを使用すると、Google が Play ストアで許可していない Android Auto アプリを簡単にインストールできます - XDA
+   原題: This free app makes it easy to install the Android Auto apps Google won't allow in the Play Store - XDA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 16:30:24 GMT
+
+2. Android Autoの新しいGemini AIでできることはすべてここにあります - WIRED
+   原題: Here’s Everything You Can Do With With the New Gemini AI on Android Auto - WIRED
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 26 Nov 2026 12:00:00 GMT
+
+3. Android Auto を再構成し、長距離ドライブの気が散りにくくするためのショートカットを追加しました - Android Police
+   原題: I reorganized Android Auto and added shortcuts to make long drives less distracting - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 20:00:10 GMT
+
+
+[Arduino]
+1. DIY: フォルクスワーゲン ヴェント用 Arduino CANbus ステアリング コントロール デコーダ - Team-BHP
+   原題: DIY: Arduino CANbus steering control decoder for Volkswagen Vento - Team-BHP
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 12:30:00 GMT
+
+2. Arduino の最新アップデートによりコードが自動的に作成される - Hackster.io
+   原題: Arduino's Latest Update Writes Your Code for You - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 12 Aug 2026 14:15:23 GMT
+
+3. 最初の ESP32 プロジェクトを退屈なものにしたくなかったので、Windows PC のロック解除キーを作成しました - XDA
+   原題: I didn't want my first ESP32 project to be boring, so I built an unlock key for my Windows PC - XDA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 20:31:22 GMT
+
+4. プロジェクト #28 – センサー – OYMotion による EMG センサー – Mk33 - Hackster.io
+   原題: Project #28 – Sensors – EMG Sensor by OYMotion – Mk33 - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 02:27:30 GMT
