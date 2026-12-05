@@ -1,0 +1,71 @@
+Searcher Daily Report
+Generated at: 2026-12-06 08:01:19
+Removed duplicates (today): 1
+Removed duplicates (7 days): 37
+
+[AI]
+1. ビットコイン取引4万1000ドル以下、AI暗号化懸念で1カ月で半減 - CNBC
+   原題: Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 15:23:35 GMT
+
+2. バイナンス、仮想通貨がAIによる暗号化の脅威に備えるため1000万ドルのプログラムを開始 - ロイター
+   原題: Binance launches $10 million program to help crypto prepare for AI-driven encryption threats - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 09:35:43 GMT
+
+3. AIと量子の警告が暗号化への懸念を呼び起こし、ビットコインが約3年ぶりの安値に下落 - 本誌
+   原題: Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 16:29:00 GMT
+
+4. 米中AI人種差別が世界を不安にさせる - ニューヨーク・タイムズ
+   原題: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 05:01:08 GMT
+
+5. 黄公聴会、AI、そして中国 - NPR
+   原題: HUANG HEARINGS, AI, AND CHINA - NPR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 22:41:20 GMT
+
+
+[CarPlay]
+1. サイバーマンデーを見逃しましたか?このワイヤレス CarPlay ディスプレイはまだ 75 ドルです。 - マッシャブル
+   原題: Missed Cyber Monday? This wireless CarPlay display is still $75. - Mashable
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 10:04:49 GMT
+
+
+[Android Auto]
+1. Android Auto がついに YouTube に対応、しかしそれは Google の約束とはまったく異なる - デジタル トレンド
+   原題: Android Auto finally gets YouTube, but it’s not quite what Google promised - Digital Trends
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 12:32:34 GMT
+
+2. Android Auto で YouTube 動画を視聴できるようになりましたが、注意点は知っておく価値があります - Android Police
+   原題: You can now watch YouTube videos on Android Auto, but the catch is worth knowing - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 00:31:00 GMT
+
+3. YouTube が Android Auto に移行 - 駐車時のみ、9to5Google が報告 - Digg
+   原題: YouTube rolls onto Android Auto—parked only, 9to5Google reports - Digg
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 14:50:26 GMT
+
+
+[Arduino]
+1. Arduino UNOを使用したシーケンシャルRGB LEDチェイサー - Hackster.io
+   原題: Sequential RGB LED Chaser with Arduino UNO - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 08:00:00 GMT
+
+2. Arduinoを使用したスマート水質監視システム - Hackster.io
+   原題: Smart Water Quality Monitoring System Using Arduino - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 08:00:00 GMT
+
+3. KiwisIoT を使用した工業生産監視システム - Hackster.io
+   原題: Industrial Production Monitoring System Using KiwisIoT - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 12:07:38 GMT
