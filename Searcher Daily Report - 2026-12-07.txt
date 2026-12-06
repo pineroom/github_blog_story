@@ -1,0 +1,81 @@
+Searcher Daily Report
+Generated at: 2026-12-07 08:00:53
+Removed duplicates (today): 1
+Removed duplicates (7 days): 35
+
+[AI]
+1. ニューヨークの賃貸人、「AIハウスフィッシング」に「騙された」と感じる - BBC
+   原題: New York renters feel 'duped' by 'AI housefishing' - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 06:08:17 GMT
+
+2. 意見 | A.I.企業は科学実験を行っています。そのように規制してください。 - ニューヨーク・タイムズ紙
+   原題: Opinion | A.I. Companies Are Doing Science Experiments. Regulate Them That Way. - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 11:00:10 GMT
+
+3. 「世界は終わっていない」：暗号化への懸念を鎮めるために米国とAI研究所が連携 - Axios
+   原題: "The world is not ending": U.S., AI labs coordinate to quell encryption fears - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 13:03:38 GMT
+
+4. NSA、AIを活用した暗号化作業に対する制限を検討中 - CNBC
+   原題: NSA is weighing restrictions on AI-powered cryptography work - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 22:41:45 GMT
+
+5. マクロヘッジファンドはAI株ブームに抵抗できなかった - Bloomberg
+   原題: Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom - Bloomberg
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 22:00:29 GMT
+
+
+[CarPlay]
+1. Gemini と話し合おう、Apple CarPlay に登場 - blog.google
+   原題: Talk it through with Gemini, now on Apple CarPlay - blog.google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 11 Nov 2026 08:00:00 GMT
+
+2. リビアン氏、AI が Apple CarPlay 論争を「時代遅れ」にするだろうと語る - Motor1.com
+   原題: Rivian Says AI Will Make The Apple CarPlay Debate 'Obsolete' - Motor1.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 07:19:02 GMT
+
+
+[Android Auto]
+1. この Android Auto 用オープンソース YouTube Music クライアントは Google 独自のアプリよりも優れています - Android Police
+   原題: This open source YouTube Music client for Android Auto is better than Google's own app - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 18:00:10 GMT
+
+2. YouTube アプリがついに Android Auto ユーザー向けに公開 - Notebookcheck
+   原題: YouTube app finally rolls out for Android Auto users - Notebookcheck
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 05 Dec 2026 11:54:00 GMT
+
+3. Android Auto には Android 11 以降が必要です – 互換性を確認してください - ZDNET
+   原題: Android Auto requires Android 11 or higher now – check your compatibility - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 09 Nov 2026 08:00:00 GMT
+
+4. Google、Android Auto がこれらの Galaxy スマートフォンで動作しなくなったことを確認 - SamMobile
+   原題: Google confirms Android Auto no longer works on these Galaxy phones - SamMobile
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 09 Nov 2026 08:00:00 GMT
+
+5. Googleマップの代わりに使えるAndroidオートナビゲーションアプリ5選 - Engadget
+   原題: 5 Android Auto Navigation Apps You Could Be Using Instead Of Google Maps - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 28 Nov 2026 19:15:00 GMT
+
+
+[Arduino]
+1. Arduino Nicla Vision を見つめながらゲームをプレイする - Hackster.io
+   原題: Play a game with your eyes on the Arduino Nicla Vision - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 06 Dec 2026 15:44:29 GMT
+
+2. Arduino、2番目のUNOブランドのシングルボードコンピュータである強力なVENTUNO Qの予約注文を開始 - Hackster.io
+   原題: Arduino Opens Pre-Orders for the Powerful VENTUNO Q, Its Second UNO-Branded Single-Board Computer - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 25 Aug 2026 14:45:50 GMT
