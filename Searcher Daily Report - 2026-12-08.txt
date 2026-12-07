@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-12-08 08:00:56
+Removed duplicates (today): 2
+Removed duplicates (7 days): 22
+
+[AI]
+1. 「AIは政府の第4部門ではない」：議員は制限を設けたいと考えている - NPR
+   原題: 'AI is not the 4th branch of government': A lawmaker wants to set limits - NPR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 10:00:00 GMT
+
+2. カリフォルニア州議会、AI企業に安全監査員の組み込みを目指す - WSJ
+   原題: California Lawmakers Seek to Embed Safety Auditors in AI Companies - WSJ
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 17:55:46 GMT
+
+3. ベイエリアの議員らが自己改善型AIの開発を遅らせる法案を発表 - NBCベイエリア
+   原題: Bay Area lawmakers announce bills to slow development of self-improving AI - NBC Bay Area
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 21:38:34 GMT
+
+4. 独占: Positron AI が 1 億 2,500 万ドルの信用枠をロック - Axios
+   原題: Exclusive: Positron AI locks up $125M credit facility - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 22:10:19 GMT
+
+5. Vance の輸出管理強化の呼びかけがオープンソース AI にとって何を意味するのか - Yahoo Finance
+   原題: What Vance's call for stronger export controls could mean for open source AI - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 21:40:54 GMT
+
+
+[CarPlay]
+1. これはあなたのバイクに CarPlay 画面を追加する最も簡単な方法です - Engadget
+   原題: This Is The Easiest Way To Add A CarPlay Screen To Your Motorcycle - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 13:45:00 GMT
+
+2. レビュー / RiderNav R7X 7 インチ ディスプレイ、CarPlay と Android Auto 搭載 - アドベンチャー ライダー - 世界に乗りましょう。
+   原題: Review / RiderNav R7X 7-Inch Display With CarPlay And Android Auto - Adventure Rider - Ride the World.
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 08:00:00 GMT
+
+3. CarPlay は Siri AI によってさらに便利になります。次のドライブで試してほしい 10 のこと - PCMag
+   原題: CarPlay Is Much More Useful With Siri AI. 10 Things to Try on Your Next Drive - PCMag
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 22 Nov 2026 08:00:00 GMT
+
+4. CarPlay の拡大する AI アプリのラインナップに Muse が含まれるようになりました - 9to5Mac
+   原題: CarPlay’s growing AI app lineup now includes Muse - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 21:25:00 GMT
+
+5. テスラはCarPlayのライバルに取り組んでいる、しかし完全なCarPlayはまだ期待できないとイーロン・マスク氏が語る - スタッフ
+   原題: Tesla is working on CarPlay rival, says Elon Musk, but don’t expect a full CarPlay just yet - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 10:52:48 GMT
+
+
+[Android Auto]
+1. 独占: Android Auto の待望のウィジェットがほぼ完成しました。その仕組みは次のとおりです - Android Authority
+   原題: Exclusive: Android Auto's long-awaited widgets are almost ready, and here's how they work - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 04:42:00 GMT
+
+2. Android Autoの大規模な見直しが間もなく登場：待望の3つのアップグレード - ZDNET
+   原題: Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 17:30:27 GMT
+
+3. Android Auto の再設計がリリース間近: 最大 6 つのウィジェット、クイック設定などをサポート [ギャラリー] - 9to5Google
+   原題: Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery] - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 15:20:00 GMT
+
+4. Android Auto の新しいウィジェットで車の画面がついに便利になる - Android Police
+   原題: Android Auto's new widgets could finally make your car screen useful - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 10:15:36 GMT
+
+5. Android Auto ウィジェットがプレリリース ベータ版でついに発見 — 新しい UI 分解では、フレッシュ ライト モードと並んで 6 つのホーム画面カードが示されている - TechRadar
+   原題: Android Auto widgets finally spotted in pre-release beta — new UI teardown shows 6 home screen cards alongside fresh light mode - TechRadar
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 12:30:49 GMT
+
+
+[Arduino]
+1. A WAP/WML 1.3 browser for microcontrollers, as an Arduino library with a PC browser - Adafruit
+   原題: A WAP/WML 1.3 browser for microcontrollers, as an Arduino library with a PC browser - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 14:45:48 GMT
+
+2. Bluetooth ベースの Arduino LED コントローラー - Hackster.io
+   原題: Bluetooth-Based Arduino LED Controller - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 07 Dec 2026 14:51:17 GMT
+
+3. 新しい VENTUNO Q ボードにより、Arduino はロボット開発を容易にしたいと考えています - The Robot Report
+   原題: With the new VENTUNO Q board, Arduino hopes to make robotics development easier - The Robot Report
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Sep 2026 07:00:00 GMT
+
+4. アーティスト向けのエレクトロニクスと Arduino マイクロコントローラー | 2026 年 10 月 1 日から 11 月 19 日まで |午後6時30分～午後9時30分 |継続教育 |ビジュアルアーツスクール | SVA NYC - スクール オブ ビジュアル アーツ | SVA
+   原題: Electronics and Arduino Microcontroller for Artists | Oct 1 - Nov 19, 2026 | 6:30-9:30 PM | Continuing Education | School of Visual Arts | SVA NYC - School of Visual Arts | SVA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 27 Jul 2026 18:08:35 GMT
+
+5. 物理的およびデジタル的な相互作用を通じて Arduino を学習するための進歩的な拡張現実フレームワーク - Nature
+   原題: A progressive augmented reality framework for learning Arduino through physical and digital interaction - Nature
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 03 Aug 2026 07:00:00 GMT
