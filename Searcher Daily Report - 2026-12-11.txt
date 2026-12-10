@@ -1,0 +1,91 @@
+Searcher Daily Report
+Generated at: 2026-12-11 08:00:58
+Removed duplicates (today): 1
+Removed duplicates (7 days): 34
+
+[AI]
+1. AI 機能の加速を理解する - Anthropic
+   原題: Understanding the acceleration in AI capabilities - Anthropic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 22:05:24 GMT
+
+2. AI の「ハックポカリプス」があなたにやってくる - 準備する方法は次のとおりです - BBC
+   原題: The AI 'hackpocalypse' is coming for you - here's how to get ready - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 10:00:00 GMT
+
+3. AIが準惑星を発見 - NPR
+   原題: AI finds a dwarf planet - NPR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 22:08:49 GMT
+
+4. AI崩壊の中心にある株に亀裂が生じている。オプショントレーダーが急襲中 - CNBC
+   原題: The stock at the center of the AI collapse is cracking. Options traders are pouncing - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 19:47:19 GMT
+
+5. Nscaleのデータセンター一時停止でAIの売れ行きが急落 - WSJ
+   原題: Nscale’s Data-Center Pause Sparks AI Selloff - WSJ
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 21:21:00 GMT
+
+
+[CarPlay]
+1. iOS 27.3 では CarPlay が便利な新しいアップグレードでさらに改善 - 9to5Mac
+   原題: CarPlay gets better in iOS 27.3 with convenient new upgrade - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 16:56:00 GMT
+
+2. これらは、Apple CarPlay をできるだけ便利にするために変更する必要がある重要な iOS 27 設定です - Supercar Blondie
+   原題: These are the crucial iOS 27 settings you need to change to make Apple CarPlay as useful as possible - Supercar Blondie
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 10:43:00 GMT
+
+3. Apple が iOS 27.2 の CarPlay で変更した点は次のとおりです。改良された Podcast やよりスマートな Siri などです。
+   原題: Here’s what Apple changed in CarPlay with iOS 27.2, including improved Podcasts and a smarter Siri - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 09:00:00 GMT
+
+
+[Android Auto]
+1. Android Auto アップデートのテストは、Gemini と会話するときのために再設計されていますが、気に入らないかもしれません - 9to5Google
+   原題: Android Auto update tests redesign for when you talk to Gemini, and you might not like it - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 17:15:00 GMT
+
+2. Android Auto の今後のウィジェットにより、古い Android スマートフォンが寒さの中に放置される可能性がある - Android Authority
+   原題: Android Auto's upcoming widgets could leave older Android phones out in the cold - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 06:47:00 GMT
+
+3. Android Auto ウィジェットがもうすぐ登場、プレビューはこちら - Droid Life
+   原題: Android Auto Widgets Are So Close, Here's a Preview - Droid Life
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 18:27:09 GMT
+
+4. Waze は会話を減らして Android Auto の最大の問題を解決しました - Android Police
+   原題: Waze fixed my biggest Android Auto problem by talking less - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 16:00:10 GMT
+
+5. Android Auto、Gemini 音声応答の新しい波形をテスト - Yahoo Autos
+   原題: Android Auto Tests New Waveform for Gemini Voice Replies - Yahoo Autos
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 22:16:00 GMT
+
+
+[Arduino]
+1. BirdBox と BirdBox 2.0: エッジ AI がどのようにしてあなたを自然 (そして感覚) と再接続できるのか | Arduino ブログ - Howl.Link
+   原題: BirdBox and BirdBox 2.0: how edge AI can reconnect you with nature (and with your senses) | Arduino Blog - Howl.Link
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 14:45:06 GMT
+
+2. SMART CLOCK – ハードウェアのデモンストレーション - Hackster.io
+   原題: SMART CLOCK – Hardware Demonstration - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 15:15:14 GMT
+
+3. Arduino 搭載車の SLAM ナビゲーション - ハッカデイ
+   原題: SLAM Navigation For An Arduino Powered Car - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 28 Oct 2026 07:00:00 GMT
