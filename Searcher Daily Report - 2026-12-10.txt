@@ -1,0 +1,106 @@
+Searcher Daily Report
+Generated at: 2026-12-10 09:11:09
+Removed duplicates (today): 1
+Removed duplicates (7 days): 29
+
+[AI]
+1. AIはどれくらいの水と電気を使うのでしょうか？ - オープンAI
+   原題: How much water and electricity does AI use? - OpenAI
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 20:58:22 GMT
+
+2. Anthropic は、Claude AI がセキュリティ システムのクラッキングに使用されるのを阻止しようとしている - BBC
+   原題: Anthropic tries to block Claude AI from being used to crack security systems - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 13:08:04 GMT
+
+3. Anthropic の AI 発見がいかにしてインターネット保護競争に火をつけたか - ニューヨーク・タイムズ
+   原題: How Anthropic’s AI Discovery Ignited a Race to Protect the Internet - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 20:08:15 GMT
+
+4. オープンソースAIの規制は米国の技術リーダーを失う可能性がある、投資家のサラ・グオ氏が警告 - Fox Business
+   原題: Regulating open-source AI could cost US its tech lead, investor Sarah Guo warns - Fox Business
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 23:24:31 GMT
+
+5. 中国、AIを制御下に置くためには「迅速な」世界的努力が必要と警告 - Newsweek
+   原題: China Warns ‘Prompt’ Global Effort Needed to Keep AI Under Control - Newsweek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 23:39:00 GMT
+
+
+[CarPlay]
+1. MetaのMuse AIエージェントがAppleのCarPlayに登場 - ギズモード
+   原題: Meta’s Muse AI Agent Is Now on Apple’s CarPlay - Gizmodo
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 16:50:17 GMT
+
+2. スクリーンミラーリングが Teslas に登場: 可能性を検討 - Tesla アプリではない
+   原題: Screen Mirroring Is Coming to Teslas: A Look at the Possibilities - Not a Tesla App
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 17:40:00 GMT
+
+3. 2 つの新しい Android Auto および CarPlay アダプターに Wi-Fi 6 が搭載 – 小型で 70 ドル未満 - ZDNET
+   原題: Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70 - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 18:26:01 GMT
+
+4. CarPlay の最高のヒントとコツ - 9to5Mac
+   原題: The best CarPlay tips and tricks - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 22:57:00 GMT
+
+5. 休日の通勤を促進する 5 つの強力な新しい Apple CarPlay アプリがリリースされました - Pocket-lint
+   原題: 5 powerful new Apple CarPlay apps just launched to boost your holiday commute - Pocket-lint
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 20:15:34 GMT
+
+
+[Android Auto]
+1. Android Author、車を除く Android Auto 上で YouTube を実行可能に - Digg
+   原題: Android Authority gets YouTube running on Android Auto—minus the car - Digg
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 22:10:29 GMT
+
+2. Android Auto の大きな新機能が登場しますが、Google は奇妙な要件を強制します - autoevolution
+   原題: A Big New Android Auto Feature Is Coming, but Google Will Enforce an Odd Requirement - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 06:13:01 GMT
+
+3. YouTube がついに Android Auto に登場 – 落とし穴あり - ZDNET
+   原題: YouTube is finally coming to Android Auto – with a catch - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 16:37:48 GMT
+
+4. Android Auto が動作しない場合Google の修正、段階的に - デジタル ブーム
+   原題: Android Auto Not Working? Google’s Fixes, Step by Step - Digital Boom
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 20:03:44 GMT
+
+
+[Arduino]
+1. プロジェクト #15: 環境 – Arduino プログラミング – Mk55 - Hackster.io
+   原題: Project #15: Environment – Arduino Programming – Mk55 - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 22:27:07 GMT
+
+2. Arduino Uno でグリッドを追跡する - ハッカデイ
+   原題: Follow The Grid With An Arduino Uno - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 16 Nov 2026 08:00:00 GMT
+
+3. ジェラルド S. アルドゥイーノの死亡記事 (2026) - イリノイ州ウィートン - ハルトグレン葬儀場および火葬センター - ウィートン - レガシーの死亡記事
+   原題: Gerald S. Arduino Obituary (2026) - Wheaton, IL - Hultgren Funeral Home and Cremation Center - Wheaton - Legacy obituary
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 08 Oct 2026 07:00:00 GMT
+
+4. Arduino がコア Zephyr 1.0 に到達 - i-programmer.info
+   原題: Arduino Reaches Core Zephyr 1.0 - i-programmer.info
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Sep 2026 07:00:00 GMT
+
+5. PiZZa: Raspberry Pi Zero 2 W 上の Arduino - Adafruit
+   原題: PiZZa: Arduino on the Raspberry Pi Zero 2 W - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 01 Jul 2026 07:00:00 GMT
