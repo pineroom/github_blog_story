@@ -1,0 +1,101 @@
+Searcher Daily Report
+Generated at: 2026-12-12 08:00:59
+Removed duplicates (today): 2
+Removed duplicates (7 days): 26
+
+[AI]
+1. 独占：AIの「ソフト国有化」が米国の安全保障上の障害に打撃 - Axios
+   原題: Exclusive: AI "soft nationalization" hits U.S. security clearance snag - Axios
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 11:43:42 GMT
+
+2. 投資家がAIに恐怖し株から逃げる5つの理由 - CBSニュース
+   原題: 5 reasons investors are freaking out about AI and fleeing stocks - CBS News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 19:28:00 GMT
+
+3. 金利とAI神経が市場を混乱させる中、ウォール街は激動の週を終える - CNN
+   原題: Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 11:22:26 GMT
+
+4. ウォール街の「雇用を減らし、解雇を増やす」AI戦略 - Bloomberg
+   原題: Wall Street’s ‘Less Hire, More Fire’ AI Strategy - Bloomberg
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 22:47:54 GMT
+
+5. OpenAI、以前の AI モデルへの批判を受けて GPT-6.3 Astra を発表 - Yahoo Finance
+   原題: OpenAI launches GPT-6.3 Astra following criticisms of prior AI model - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 21:22:37 GMT
+
+
+[CarPlay]
+1. Rivian R2 の運転中に CarPlay を見逃さなかった理由 - Ars Technica
+   原題: Why I didn’t miss CarPlay while driving the Rivian R2 - Ars Technica
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 18:13:47 GMT
+
+2. Starlink がワイヤレス Apple CarPlay を破壊 - CEoutlook.com
+   原題: Starlink Breaks Wireless Apple CarPlay - CEoutlook.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 22:54:37 GMT
+
+3. AAWireless NEXUS および NANO Android Auto アダプターがそれぞれ 70 ドルで発売 - Android Authority
+   原題: AAWireless NEXUS and NANO Android Auto adapters go on sale for $70 each - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 22:01:00 GMT
+
+4. iOS 27 MiniPlayer が CarPlay ユーザーにとって大きな変革をもたらす理由 - Engadget
+   原題: Why The iOS 27 MiniPlayer Is A Game Changer For CarPlay Users - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 29 Nov 2026 08:00:00 GMT
+
+5. ヒュンダイや起亜自動車が発売されずに2026年が終わる中、アップルのCarPlay Ultra拡張はアストンマーティンで行き詰まっている - MacDailyNews
+   原題: Apple’s CarPlay Ultra expansion stalls at Aston Martin as 2026 closes without Hyundai or Kia launches - MacDailyNews
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 19:10:51 GMT
+
+
+[Android Auto]
+1. Googleは、Android Autoの再設計を使用するにはこれらのアップデートが必要であると述べていますが、ウィジェットはまだありません - 9to5Google
+   原題: Google says you need these updates to use Android Auto redesign, no widgets yet - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 18:00:00 GMT
+
+2. Android Auto の新しい外観が登場しましたが、要点を外しています - Android Central
+   原題: Android Auto's new look is here, and it's missing the point - Android Central
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 22:33:43 GMT
+
+3. この 60 ドルのアップグレードで、Android Auto が車内でよりスムーズに動作できるようになります - Android Police
+   原題: Android Auto can run a lot smoother in your car with this $60 upgrade - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 23:09:55 GMT
+
+4. この Android Auto 機能の欠如は乗客として腹立たしいです - Android Police
+   原題: This missing Android Auto feature infuriates me as a passenger - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 11:30:10 GMT
+
+5. Google、Android Auto の大幅な再設計の展開を開始 [ギャラリー] - 9to5Google
+   原題: Google starts rolling out major Android Auto redesign [Gallery] - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 14:03:00 GMT
+
+
+[Arduino]
+1. 手編みの籐から金箔まで、Victoria Arduino がオーダーメイドのコーヒーマシンをソウルに導入 - Comunicaffe International
+   原題: From hand-woven wicker to gold leaf, Victoria Arduino brings bespoke coffee machines to Seoul - Comunicaffe International
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 10:49:59 GMT
+
+2. 古い車をスピードアップする - Hackster.io
+   原題: Bringing Older Cars Up to Speed - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 16:45:37 GMT
+
+3. Arduino Nano ファミリーが XL になりました - Adafruit
+   原題: The Arduino Nano family is now XL - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 11 Nov 2026 08:00:00 GMT
