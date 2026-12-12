@@ -1,0 +1,101 @@
+Searcher Daily Report
+Generated at: 2026-12-13 08:00:53
+Removed duplicates (today): 2
+Removed duplicates (7 days): 31
+
+[AI]
+1. 16 歳の少年が AI 副業を構築するために「徹夜」 - 1 日で 23,000 ドルをもたらした - CNBC
+   原題: 16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 13:00:01 GMT
+
+2. 摂食障害を持つ人々がAIチャットボットに頼ると、「病気の選択」が起こる可能性がある - NPR
+   原題: When people with eating disorders turn to AI chatbots, 'sick choices' can happen - NPR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 10:00:00 GMT
+
+3. I チームのクイック ヒント: AI によるホリデー ショッピング警告 - ABC7 Chicago
+   原題: I-Team Quick Tip: AI holiday shopping warning - ABC7 Chicago
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 21:26:17 GMT
+
+4. JD・ヴァンス氏、AIブームの中で「革命」を回避するため利益分配を拡大するよう幹部らに要請 - ガーディアン紙
+   原題: JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’ - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 21:22:00 GMT
+
+5. AI を活用したサイバー攻撃では、スピードがすべて - CNN
+   原題: In AI-powered cyberattacks, it’s all about speed - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 11:00:22 GMT
+
+
+[CarPlay]
+1. CarPlay には 2 つの異なる Claude アプリが追加されました - 9to5Mac
+   原題: CarPlay now has two different Claude apps - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 15:27:00 GMT
+
+2. iPhone が CarPlay と連携して駐車場所を追跡できる - その方法をご紹介します - Engadget
+   原題: Your iPhone Can Work With CarPlay To Track Your Parking Spots — Here's How - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 20:30:00 GMT
+
+3. マスク氏、テスラ向けのCarPlay風の携帯電話プロジェクトを示唆 - InsideEVs
+   原題: Musk Hints At CarPlay-Like Phone Projection For Teslas - InsideEVs
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 08:00:00 GMT
+
+4. Apple CarPlayの問題は厄介です。それらを修正する方法は次のとおりです - Motor1.com
+   原題: Apple CarPlay Problems Are Annoying. Here's How To Fix Them - Motor1.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 12:58:19 GMT
+
+5. Anthropic の Claude Duet が CarPlay と Mac に登場、2 番目の Claude アプリがダッシュボードに登場 - BigGo Finance
+   原題: Anthropic's Claude Duet Hits CarPlay and Mac as Second Claude App Lands on the Dashboard - BigGo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 15:55:00 GMT
+
+
+[Android Auto]
+1. Android Auto の最も人気のあるアプリを、より優れた代替アプリに置き換えました。もう後戻りはできない - Android Police
+   原題: I replaced Android Auto's most popular apps with better alternatives; now I can't go back - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 16:00:10 GMT
+
+2. 何年も前に設定しておけばよかった 1 タップの Android Auto ショートカット - How-To Geek
+   原題: The 1-tap Android Auto shortcut I wish I had set up years ago - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 11:30:14 GMT
+
+3. GTA VI ミニマップを Android Auto に追加しました。バイスシティを運転しているような気分 - Android Police
+   原題: I added a GTA VI mini map to Android Auto; it feels like I'm driving around Vice City - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 11:00:10 GMT
+
+4. Google、再設計の展開に伴い Android Auto ベータ版を全員に公開 - 9to5Google
+   原題: Google opens Android Auto beta to everyone as redesign rolls out - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 13:30:00 GMT
+
+5. PSA: Android Auto「2026 Update」が最初のユーザー向けに利用可能になりました - autoevolution
+   原題: PSA: Android Auto "2026 Update" Now Available for the First Users - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 09:07:46 GMT
+
+
+[Arduino]
+1. TinyWifiDongle: マイクロコントローラーを USB WiFi ドングルに変える Arduino ライブラリ - Adafruit
+   原題: TinyWifiDongle: an Arduino library turning a microcontroller into a USB WiFi dongle - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 23 Nov 2026 08:00:00 GMT
+
+2. DIY: フォルクスワーゲン ヴェント用 Arduino CANbus ステアリング コントロール デコーダ - Team-BHP
+   原題: DIY: Arduino CANbus steering control decoder for Volkswagen Vento - Team-BHP
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 03 Dec 2026 08:00:00 GMT
+
+3. Arduino と Python を使用したスマートな商品カウンター - Adafruit
+   原題: A smart product counter with Arduino & Python - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 18 Nov 2026 08:00:00 GMT
