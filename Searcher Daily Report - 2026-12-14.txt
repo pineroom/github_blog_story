@@ -1,0 +1,101 @@
+Searcher Daily Report
+Generated at: 2026-12-14 09:10:50
+Removed duplicates (today): 1
+Removed duplicates (7 days): 29
+
+[AI]
+1. サイバー攻撃が世界中に猛威を振るっています。 AI はまだ始まったばかり - CNN
+   原題: Cyberattacks are ravaging the world. And AI is just getting started - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 05:50:10 GMT
+
+2. アンスロピックのアモデイCEO、AI技術は「予測不可能」で業界リーダーは深く懸念する必要があると発言 - CNBC
+   原題: Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 15:46:31 GMT
+
+3. 国連、新たな報告書でA.I.による児童被害の可能性を概説 - ニューヨーク・タイムズ
+   原題: U.N. Outlines A.I.’s Potential for Child Harm in New Report - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 14 Dec 2026 00:00:05 GMT
+
+4. 議員らはNvidiaのAIチップを中国から締め出すための斬新なハイテク修正を推進 - Inc.com
+   原題: Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 23:57:14 GMT
+
+5. Anthropic CEOのダリオ・アモデイ氏、AI絶滅のリスクは10%よりも「はるかに低い」と語る - CBSニュース
+   原題: Anthropic CEO Dario Amodei says AI extinction risk is "much lower" than 10% - CBS News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 14 Dec 2026 00:00:00 GMT
+
+
+[CarPlay]
+1. Apple CarPlayのショートカットを使用できる3つのクールな方法 - Engadget
+   原題: 3 Cool Ways You Can Use Shortcuts For Apple CarPlay - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 13:15:00 GMT
+
+2. これらの iPhone アプリはすべての CarPlay ダッシュボードに属します - MakeUseOf
+   原題: These iPhone apps belong on every CarPlay dashboard - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 19:00:16 GMT
+
+3. CarPlay GPS が間違った位置を表示する理由 (およびその修正方法) - Engadget
+   原題: Why Your CarPlay GPS Is Showing The Wrong Location (And How To Fix It) - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 17:15:00 GMT
+
+4. Twelve South 2026 ホリデー セールが最大 60% オフ: Airfly Drive CarPlay アダプター、MagSafe 充電器など - 9to5Mac
+   原題: Twelve South 2026 holiday deals up to 60% off: Airfly Drive CarPlay adapter, MagSafe chargers, more - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 12:58:00 GMT
+
+5. あなたがおそらく知らなかった便利な食品アプリが Apple CarPlay で利用可能になった - Engadget
+   原題: The Useful Food Apps You Probably Never Knew Were Available On Apple CarPlay - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 23:00:00 GMT
+
+
+[Android Auto]
+1. 待望の Android Auto の再設計がユーザーに公開されています - その様子は次のとおりです - TechRadar
+   原題: The long-awaited Android Auto redesign is now rolling out to users — and here's how it looks - TechRadar
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 14:30:00 GMT
+
+2. 音楽やポッドキャストを聴くための Android Auto アプリ 5 選 - Engadget
+   原題: 5 Android Auto Apps For Listening To Music And Podcasts - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 20:45:00 GMT
+
+3. Google、Android Auto で YouTube の展開を開始 - autoevolution
+   原題: Google Starts Rolling Out YouTube on Android Auto - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 07:19:33 GMT
+
+4. エクスペリエンスに影響を与える可能性がある 4 つの Android Auto 設定 - Engadget
+   原題: 4 Android Auto Settings That Could Be Affecting Your Experience - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 19:30:00 GMT
+
+5. 一部の古い Android スマートフォンは Android Auto 権限を失いました - Engadget
+   原題: Some Older Android Phones Just Lost Android Auto Privileges - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 18:15:00 GMT
+
+
+[Arduino]
+1. Raspberry Pi と Arduino: 5 ドルの Pico 2 から 305 ドルの Pi 5 の価格 - shattered.io
+   原題: Raspberry Pi vs Arduino: $5 Pico 2 to $305 Pi 5 Prices - shattered.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 05:11:08 GMT
+
+2. AI と Arduino でジープ ECU を読み取る - Hackaday
+   原題: Reading Jeep ECUs With AI And Arduino - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 08:00:00 GMT
+
+3. Arduino、2番目のUNOブランドのシングルボードコンピュータである強力なVENTUNO Qの予約注文を開始 - Hackster.io
+   原題: Arduino Opens Pre-Orders for the Powerful VENTUNO Q, Its Second UNO-Branded Single-Board Computer - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 25 Aug 2026 14:45:50 GMT
