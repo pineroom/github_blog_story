@@ -1,0 +1,73 @@
+Searcher Daily Report
+Generated at: 2026-12-16 08:00:58
+Removed duplicates (today): 1
+Removed duplicates (7 days): 37
+
+[AI]
+1. 人間がAIに追いつけなくなる段階が始まっている、とアンスロピック氏が語る - BBC
+   原題: Point at which humans can no longer keep pace with AI has begun, Anthropic says - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 18:02:43 GMT
+
+2. トランプ大統領がサイバー責任者に指名した人物、国防総省のAI大手のブラックリスト化を支援後、アンスロピック社に投資 - CNBC
+   原題: Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 11:00:01 GMT
+
+3. 最先端の AI 企業に独立した評価者を組み込むための政策原則 - Anthropic
+   原題: Policy principles for embedding independent evaluators in frontier AI companies - Anthropic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 21:42:11 GMT
+
+4. ロシアの工作員がいかにして AI を利用して外国人をウクライナ戦争に誘い込んだか - ニューヨーク・タイムズ
+   原題: How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 17:00:05 GMT
+
+5. ロシア企業、AIを利用して外国人男性をウクライナで戦うよう誘惑、AI企業が発表 - ロイター
+   原題: Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 18:08:35 GMT
+
+
+[CarPlay]
+1. すべてのドライバーが必要とする (そしておそらくあなたは使っていない) 14 の隠された CarPlay 機能 - スタッフ
+   原題: 14 hidden CarPlay features every driver needs (and you’re probably not using) - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 13 Dec 2026 08:00:00 GMT
+
+2. 2027 年トライアンフ タイガー 900: レーダー、タッチスクリーン、CarPlay、1 PS その他 - SPEEDWEEK.com
+   原題: Triumph Tiger 900 for 2027: radar, touchscreen, CarPlay and 1 PS more - SPEEDWEEK.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 17:13:06 GMT
+
+
+[Android Auto]
+1. Android Auto タスクバーを好きな場所に移動する最も簡単な方法 - Engadget
+   原題: The Simplest Way To Move Your Android Auto Taskbar Anywhere You Want - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 15:45:00 GMT
+
+2. Android Auto の再設計がベータ版で公開、全画面マップ付き、ウィジェットはまだなし - TechRepublic
+   原題: Android Auto Redesign Rolls Out in Beta With Full-Screen Maps, No Widgets Yet - TechRepublic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 15:39:51 GMT
+
+3. Android Auto の新しい再設計が限定ベータ版で利用可能に - GSMArena.com ニュース - GSMArena.com
+   原題: Android Auto's new redesign is available in a limited beta - GSMArena.com news - GSMArena.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 22:02:02 GMT
+
+4. Google、Android Auto Redesignのベータ版を開始 - CEoutlook.com
+   原題: Google Starts Android Auto Redesign Beta - CEoutlook.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 14 Dec 2026 23:41:38 GMT
+
+5. Android Auto の新機能を誰よりも早く試す方法 - How-To Geek
+   原題: Here’s how to try out new Android Auto features before everyone else - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 22:02:44 GMT
+
+
+[Arduino]
+- No new items after dedupe
