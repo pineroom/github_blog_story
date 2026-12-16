@@ -1,0 +1,96 @@
+Searcher Daily Report
+Generated at: 2026-12-17 08:01:43
+Removed duplicates (today): 1
+Removed duplicates (7 days): 31
+
+[AI]
+1. 学校と保護者に AI 製品のコントロールを提供する - blog.google
+   原題: Providing schools and parents controls for AI products - blog.google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 16:45:17 GMT
+
+2. 独占：Google、FTC和解で学校にAIモードのオプトアウトを認め10億ドル支払う - ロイター
+   原題: EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 22:11:43 GMT
+
+3. グーグル、学校でのAI利用を巡り10億ドルの和解に合意 - アルジャジーラ
+   原題: Google agrees to $1bn settlement over AI use in schools - Al Jazeera
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 21:51:23 GMT
+
+4. メタはAIシステムを訓練するために書籍をスキャンして破棄する計画を立てていたことが文書で明らかに - ガーディアン
+   原題: Meta planned to scan and destroy books to train AI systems, documents show - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 19:48:00 GMT
+
+5. ハッカーはどのようにしてあなたの最も深い秘密を盗んでいるのか - ニューヨーク・タイムズ
+   原題: How Hackers Are Stealing Your Deepest Secrets - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 14:15:31 GMT
+
+
+[CarPlay]
+1. CarPlay ウルトラはどこにありますか? - MacRumors
+   原題: Where is CarPlay Ultra? - MacRumors
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 15:28:19 GMT
+
+2. CarPlayがiOS 27.3でSiri AIを大幅にアップグレード - SlashGear
+   原題: CarPlay Is Getting A Major Siri AI Upgrade In iOS 27.3 - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 00:45:00 GMT
+
+3. Plexamp が Apple Music スタイルのピンを CarPlay に追加 - 9to5Mac
+   原題: Plexamp adds Apple Music-style pins to CarPlay - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 20:40:00 GMT
+
+4. 2027 年の CarPlay Ultra の可用性: Aston Martin のみ - ガジェットハック
+   原題: CarPlay Ultra Availability in 2027: Only Aston Martin - Gadget Hacks
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 18:08:24 GMT
+
+5. この小さなワイヤレス Apple CarPlay アダプターは、私の毎日の車の使い方を完全に変えました - スタッフ
+   原題: This tiny wireless Apple CarPlay adapter has completely changed how I use my car every day - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 13:05:14 GMT
+
+
+[Android Auto]
+1. AAWireless の小型 Nexus アダプターと Nano アダプターが販売開始 - ArenaEV - ArenaEV
+   原題: AAWireless' smaller Nexus and Nano adapters are now on sale - ArenaEV - ArenaEV
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 13:46:01 GMT
+
+2. How To Play GTA 6 on Android Auto - autoevolution
+   原題: How To Play GTA 6 on Android Auto - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 06:53:45 GMT
+
+
+[Arduino]
+1. HDMI audio for the LT8912B DSI to DVI Converter: Arduino, CircuitPython and Raspberry Pi - Adafruit
+   原題: HDMI audio for the LT8912B DSI to DVI Converter: Arduino, CircuitPython and Raspberry Pi - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 22:22:22 GMT
+
+2. Arduino 用の Tiny BASIC が瞬時に「Hello World」に移行 - ハッカデイ
+   原題: Tiny BASIC For Arduino Goes To ‘Hello World’ In A Flash - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 00:00:00 GMT
+
+3. エッジ AI とフィジカル AI が必要ですか? Arduino Ventuno Q のご紹介 - デザインニュース
+   原題: Want Edge & Physical AI? Meet the Arduino Ventuno Q - Design News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 13 Nov 2026 08:00:00 GMT
+
+4. 電圧のみからの 1 セル LiPo のバッテリーの割合 - Adafruit
+   原題: Battery percentage of a 1-cell LiPo from voltage only - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 19:45:40 GMT
+
+5. PiZZa が Raspberry Pi SBC を強力な Arduino に変える - Hackster.io
+   原題: PiZZa Turns Your Raspberry Pi SBC Into a Powerful Arduino - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 08 Jul 2026 01:26:46 GMT
