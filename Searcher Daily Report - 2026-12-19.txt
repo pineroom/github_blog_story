@@ -1,0 +1,76 @@
+Searcher Daily Report
+Generated at: 2026-12-19 01:13:05
+Removed duplicates (today): 3
+Removed duplicates (7 days): 37
+
+[AI]
+1. CoreWeave が AI をサポートブーム。崩壊したらどうなるの？ - ニューヨーク・タイムズ紙
+   原題: CoreWeave Is Propping Up the A.I. Boom. What if It Collapses? - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 11:54:01 GMT
+
+2. FAAの「性急な」AIツール導入で航空機利用者が危険にさらされると内部告発者が警告 - NPR
+   原題: Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk - NPR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 14:15:36 GMT
+
+3. ゴールドマンのカプラン氏、AIの成果が出る前にFRBはインフレに直面しなければならないと発言 - Bloomberg.com
+   原題: Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off - Bloomberg.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 15:32:29 GMT
+
+4. Redditの期限切れとなるGoogle契約は、より大きなAIビジネスへの道を開く可能性がある - 本誌
+   原題: Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business - Barron's
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 14:59:00 GMT
+
+5. Google、10億ドルを支払い、学生がAIなしでオンライン検索できるようにすることに同意- ニューヨーク・タイムズ紙
+   原題: Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 17 Dec 2026 16:08:00 GMT
+
+
+[CarPlay]
+1. AAWireless の新しい Android Auto および CarPlay アダプターは小型で、69.99 ドルで入手可能 - 9to5Google
+   原題: AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99 - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 08:00:00 GMT
+
+2. 人気の新しい Twelve South AirFly Drive ワイヤレス CarPlay & Android Auto アダプターが史上最安値の 32 ドルに戻ってきました - 9to5Toys
+   原題: Popular new Twelve South AirFly Drive Wireless CarPlay & Android Auto Adapter now back at $32 all-time low - 9to5Toys
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 14 Dec 2026 09:09:00 GMT
+
+
+[Android Auto]
+1. AAWireless Nexus と Nano の実践: ワイヤレス Android Auto はかつてないほど小さく (または簡単に) - Android Authority
+   原題: AAWireless Nexus and Nano hands-on: Wireless Android Auto has never been this tiny (or easy) - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 10:00:00 GMT
+
+
+[Arduino]
+1. 36 ドルの Arduino UNO UWB Shield は UNO Q SBC に屋内測位を追加します - CNX ソフトウェア
+   原題: $36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC - CNX Software
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 04:22:45 GMT
+
+2. Arduino を使用してホリデー ライトを作成し、クリスマス チューンを演奏する - デザイン ニュース
+   原題: Use Arduino to Create Holiday Lights and Play Christmas Tunes - Design News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 05:37:05 GMT
+
+3. Arduino、ESP32、Python を使用したアニメーション OLED ロボットの目 - Hackster.io
+   原題: Animated OLED Robot Eyes with Arduino, ESP32 & Python - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 05:53:51 GMT
+
+4. チャッティースガル州の学校の学生が、子供が近づくと停止する Arduino 搭載のスマート エスカレーターを構築... - Moneycontrol.com
+   原題: Chhattisgarh school students build Arduino-powered smart escalator that stops when a child approaches... - Moneycontrol.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 08:25:59 GMT
+
+5. ジェラルド S. Arduino の死亡記事 (2026) - イリノイ州ウィートン - ハルトグレン葬儀場および火葬センター - ウィートン - レガシー |訃報
+   原題: Gerald S. Arduino Obituary (2026) - Wheaton, IL - Hultgren Funeral Home and Cremation Center - Wheaton - Legacy | Obituary
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 08 Oct 2026 07:00:00 GMT
