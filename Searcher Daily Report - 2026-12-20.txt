@@ -1,0 +1,106 @@
+Searcher Daily Report
+Generated at: 2026-12-20 08:01:06
+Removed duplicates (today): 2
+Removed duplicates (7 days): 25
+
+[AI]
+1. AI 研究に対する保護措置を拡大する - Anthropic
+   原題: Expanding our safeguards on AI research - Anthropic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 01:45:19 GMT
+
+2. オープンサイエンスに対する Anthropic のガードレールは AI のリスクを急速に増大させる - Interconnects AI
+   原題: Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 14:24:43 GMT
+
+3. Anthropic の共同創設者、2027 年は 10 倍の困難になるため「クリスマスは少し寝てください」と語る - フォーチュン
+   原題: Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times as hard - Fortune
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 17 Dec 2026 08:02:00 GMT
+
+4. 「今や誰もがターゲット」：AIによるハッキングでサイバーセキュリティ企業は「限界に達した」 - ガーディアン紙
+   原題: ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 17:09:00 GMT
+
+5. Apple はデバイス上で実行できる Siri AI エージェントを構築中 - 9to5Mac
+   原題: Apple is building Siri AI agents to run on your device - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 22:11:00 GMT
+
+
+[CarPlay]
+1. これら 10 個の AI チャットボット アプリで CarPlay のアップグレードが継続 - 9to5Mac
+   原題: CarPlay upgrades keep coming with these 10 AI chatbot apps - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 18:07:00 GMT
+
+2. Apple CarPlay による車内での音楽の自動再生を停止する方法 - BGR
+   原題: How To Stop Apple CarPlay From Auto-Playing Music In Your Car - BGR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 21:17:00 GMT
+
+3. Apple CarPlay ユーザーは Grok Bot を動作させることができるようになりました - AppleInsider
+   原題: Apple CarPlay users can now put Grok Bot to work - AppleInsider
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 19:01:00 GMT
+
+4. CarPlay 画面に雪の結晶のアイコンが表示されました。これが何を意味するか - ハウツーオタク
+   原題: A snowflake icon just appeared on your CarPlay screen. Here's what it means - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 18:00:14 GMT
+
+5. この昔ながらの Google マップのライバルが、Android Auto と CarPlay で警察からの警告と道路警報を発令 - autoevolution
+   原題: This Old-School Google Maps Rival Just Got Police Warnings, Road Alerts on Android Auto and CarPlay - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 08:29:44 GMT
+
+
+[Android Auto]
+1. 新しい Android Auto エクスペリエンスを試してみました。 Googleはついに成功した - Android Police
+   原題: I tried the new Android Auto experience; Google finally nailed it - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 20:00:10 GMT
+
+2. 2027 年初頭に Android Auto に期待される 4 つの新機能 - SlashGear
+   原題: 4 New Features Expected In Android Auto In Early 2027 - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 15:45:00 GMT
+
+3. このアプリを使用すると、Android Auto で広告と DJ チャット付きの GTA ラジオを聴くことができます - autoevolution
+   原題: This App Lets You Listen to GTA Radio, With Ads and DJ Chatter, on Android Auto - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 07:50:49 GMT
+
+4. Android Auto の大規模な再設計が展開され始めています - The Verge
+   原題: Android Auto’s big redesign is starting to roll out - The Verge
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 08:00:00 GMT
+
+5. Android Auto が切断され続けますか?間違っている可能性のあるものは次のとおりです - Motor1.com
+   原題: Android Auto Keeps Disconnecting? Here's What Might Be Wrong - Motor1.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 19 Dec 2026 13:53:31 GMT
+
+
+[Arduino]
+1. Arduino、ESP32、Python を使用したアニメーション OLED ロボットの目 - Adafruit
+   原題: Animated OLED robot eyes with Arduino, ESP32 & Python - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 20:09:28 GMT
+
+2. TinyWifiDongle Arduino ライブラリは、ESP32-S3 および Raspberry Pi Pico 2 W ボードを USB WiFi アダプターに変換します - CNX ソフトウェア
+   原題: TinyWifiDongle Arduino library turns ESP32-S3 and Raspberry Pi Pico 2 W boards into USB WiFi adapters - CNX Software
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 24 Nov 2026 08:00:00 GMT
+
+3. Arduino UNO UWB Shieldでトラッキングが追加 - アプリ開発者マガジン
+   原題: Arduino UNO UWB Shield Adds Tracking - App Developer Magazine
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 18:30:21 GMT
+
+4. Victoria Arduino L’Atelier × Rinaldy Yunardi: 3 つのエスプレッソ マシン、3 つの時間の表現 - プレステージ オンライン シンガポール
+   原題: Victoria Arduino L’Atelier × Rinaldy Yunardi: Three Espresso Machines, Three Expressions of Time - Prestige Online Singapore
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 16:00:58 GMT
