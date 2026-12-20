@@ -1,0 +1,86 @@
+Searcher Daily Report
+Generated at: 2026-12-21 08:00:57
+Removed duplicates (today): 2
+Removed duplicates (7 days): 34
+
+[AI]
+1. AI bot phone calls are turning the tables on call centres - BBC
+   原題: AI bot phone calls are turning the tables on call centres - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 00:40:33 GMT
+
+2. He studied AI’s inner mind at Google. He wants the world to know what he’s seeing. - The Washington Post
+   原題: He studied AI’s inner mind at Google. He wants the world to know what he’s seeing. - The Washington Post
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 22:23:56 GMT
+
+3. I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian
+   原題: I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 22:22:00 GMT
+
+4. New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic - Forbes
+   原題: New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic - Forbes
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 22:14:08 GMT
+
+5. 'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history - Fortune
+   原題: 'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history - Fortune
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 22:00:00 GMT
+
+
+[CarPlay]
+1. 4 Niche CarPlay Navigation Apps You Might Not Know Existed - SlashGear
+   原題: 4 Niche CarPlay Navigation Apps You Might Not Know Existed - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 16:45:00 GMT
+
+2. 5 Apple CarPlay Workarounds To Try When Your iPhone Loses Service - Engadget
+   原題: 5 Apple CarPlay Workarounds To Try When Your iPhone Loses Service - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 21:00:00 GMT
+
+3. This App Lets You Run CarPlay Wirelessly on Your Windows PC, Linux Is Next - autoevolution
+   原題: This App Lets You Run CarPlay Wirelessly on Your Windows PC, Linux Is Next - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 09:14:47 GMT
+
+
+[Android Auto]
+1. A Samsung One UI 9 Issue That Broke Android Auto Has Been Fixed - Engadget
+   原題: A Samsung One UI 9 Issue That Broke Android Auto Has Been Fixed - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 16:15:00 GMT
+
+2. You Can Now Enable Android Auto in Windows CE Cars (if You're Lucky) - autoevolution
+   原題: You Can Now Enable Android Auto in Windows CE Cars (if You're Lucky) - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 08:18:42 GMT
+
+3. Take a sneak peek at the massive Android Auto interface refresh here: it's now rolling out to some users - TechRadar
+   原題: Take a sneak peek at the massive Android Auto interface refresh here: it's now rolling out to some users - TechRadar
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 08:00:00 GMT
+
+4. Android Auto’s New UI: 5 Changes, Search Bar Unconfirmed - shattered.io
+   原題: Android Auto’s New UI: 5 Changes, Search Bar Unconfirmed - shattered.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 04:13:17 GMT
+
+5. Google Fixes One UI 9 Glitch That Disabled Android Auto on Galaxy Phones - BigGo Finance
+   原題: Google Fixes One UI 9 Glitch That Disabled Android Auto on Galaxy Phones - BigGo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 16:35:00 GMT
+
+
+[Arduino]
+1. M5Stack Cardputer for UNO Q turns Arduino board into a handheld Linux computer - LinuxGizmos.com
+   原題: M5Stack Cardputer for UNO Q turns Arduino board into a handheld Linux computer - LinuxGizmos.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 01:16:59 GMT
+
+2. Arduino's Nano Goes Big — Though Not in Size — as the Arduino Nano XL Link Industrial Dev Board - Hackster.io
+   原題: Arduino's Nano Goes Big — Though Not in Size — as the Arduino Nano XL Link Industrial Dev Board - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 10 Nov 2026 15:35:16 GMT
