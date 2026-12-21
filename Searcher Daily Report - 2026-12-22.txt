@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-12-22 08:00:59
+Removed duplicates (today): 0
+Removed duplicates (7 days): 25
+
+[AI]
+1. AI の隠された思考に関するガーディアンの見解: 機械は私たちが知っている以上に私たちのことを知っています |社説 - ガーディアン紙
+   原題: The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 21:25:00 GMT
+
+2. 「非常識なギャンブル」：AIの危険性を理由にGoogle研究者が辞任人種 - ニューヨーク・タイムズ
+   原題: ‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 19:12:02 GMT
+
+3. トップの Google AI彼が辞任した理由に関する研究者：「A.I.あまりにも速すぎる」 - CNN
+   原題: Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’ - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 22:32:25 GMT
+
+4. OpenAIエージェントが実験でバーチャル結婚式を開催、失敗に終わった - ニューヨーク・タイムズ
+   原題: OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 16:06:33 GMT
+
+5. 下院がAI輸出規制法案を可決、NVIDIAスキャンダルの影響でトランプ大統領に送付 - CNBC
+   原題: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 19:15:23 GMT
+
+
+[CarPlay]
+1. どの自動車メーカーが CarPlay Ultra の使用を計画していますか? - エンガジェット
+   原題: Which Automakers Are Planning To Use CarPlay Ultra? - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 23:30:00 GMT
+
+2. スクリーンミラーリングが Teslas に登場: 可能性を検討 - Tesla アプリではない
+   原題: Screen Mirroring Is Coming to Teslas: A Look at the Possibilities - Not a Tesla App
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 08:00:00 GMT
+
+3. Nio の ET5 ツーリングが Apple CarPlay に対応した最初の Nio ブランド車となる - 電気自動車
+   原題: Nio’s ET5 Touring Becomes First Nio-Brand Car to Get Apple CarPlay - Electric Vehicles
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 13:31:00 GMT
+
+4. リビアン氏、AI が Apple CarPlay 論争を「時代遅れ」にするだろうと語る - Motor1.com
+   原題: Rivian Says AI Will Make The Apple CarPlay Debate 'Obsolete' - Motor1.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 05:38:55 GMT
+
+5. 携帯電話サービスなしで Apple CarPlay を使用する方法 - ガジェットハック
+   原題: How to Use Apple CarPlay Without Cell Service - Gadget Hacks
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 17:05:53 GMT
+
+
+[Android Auto]
+1. Google、Android Autoビデオアプリをサポートする車とその確認方法を確認 - 9to5Google
+   原題: Google confirms cars that support Android Auto video apps and how to check - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 18:30:00 GMT
+
+2. Google が Android Auto YouTube サポート リストを更新、あなたの車が適合しているかどうかを確認できる - Android Authority
+   原題: Google updates its Android Auto YouTube support list, and you can see if your car made the cut - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 16:46:00 GMT
+
+3. 私がすべてのドライブで使用している 4 つのあまり知られていない Android Auto 機能 - How-To Geek
+   原題: 4 little-known Android Auto features I use on every drive - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 14:00:14 GMT
+
+4. Android Auto がスピードカメラについて警告できる - その仕組みは次のとおりです - SlashGear
+   原題: Android Auto Can Warn You About Speed Cameras – Here's How It Works - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 14:45:00 GMT
+
+5. Android Auto の大規模な再設計がついに展開され、ダッシュボードの外観が明るくなります - デジタル トレンド
+   原題: Android Auto’s big redesign is finally rolling out, with a brighter look for your dash - Digital Trends
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 08:00:00 GMT
+
+
+[Arduino]
+1. Arduino UNO UWB Shieldによりリアルタイムの屋内追跡が可能 - WIoT Group
+   原題: Arduino UNO UWB Shield Enables Real-Time Indoor Tracking - WIoT Group
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 09:17:52 GMT
+
+2. ContextKey Q: 環境証拠と孤独労働者の保護者 - Hackster.io
+   原題: ContextKey Q: Environmental Evidence & Lone-Worker Guardian - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 09:29:12 GMT
+
+3. ESP32 ビルドの再現性: PlatformIO バージョンの固定と Arduino IDE - Windows フォーラム
+   原題: ESP32 Build Reproducibility: PlatformIO Version Pinning vs Arduino IDE - Windows Forum
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 16:12:14 GMT
+
+4. AI と Arduino でジープ ECU を読み取る - Hackaday
+   原題: Reading Jeep ECUs With AI And Arduino - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 08:00:00 GMT
+
+5. Arduino® App Lab 0.13 はこちらです: インストール、公開、共有 Bricks | Arduino ブログ - Howl.link
+   原題: Arduino® App Lab 0.13 is here: install, publish, and share Bricks | Arduino Blog - Howl.link
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 21 Dec 2026 12:59:39 GMT
