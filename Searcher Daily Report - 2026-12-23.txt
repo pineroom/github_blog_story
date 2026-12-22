@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2026-12-23 08:01:16
+Removed duplicates (today): 2
+Removed duplicates (7 days): 26
+
+[AI]
+1. 意見 |中世の僧侶がAIについて教えてくれること- ニューヨーク・タイムズ紙
+   原題: Opinion | What Medieval Monks Can Teach Us About A.I. - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 10:01:31 GMT
+
+2. AI が人間の設計を変更し、人々を怒らせている - CNN
+   原題: AI is altering human-made designs — and it’s making people mad - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 15:00:21 GMT
+
+3. トランプ大統領、AIチップ輸出規制法案に署名するかどうかは未定 - CNBC
+   原題: Trump leaves open whether he’ll sign AI chip export control bill - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 22:15:00 GMT
+
+4. 中国とEU、AIチップの輸出を制限する米国の動きを批判 - BBC
+   原題: China and EU criticise US move to restrict AI chip exports - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 14:38:28 GMT
+
+5. 独占：Nvidiaが低迷する中、Intelが中国のAIチップの主要契約を獲得 - ロイター
+   原題: EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 16:00:49 GMT
+
+
+[CarPlay]
+1. 100 ドル未満で車に Android Auto を追加する方法: 3 つの簡単な方法 - ZDNET
+   原題: How to add Android Auto to your car for under $100: 3 easy ways - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 19:44:50 GMT
+
+2. iOS 27.3 では CarPlay が便利な新しいアップグレードでさらに改善 - 9to5Mac
+   原題: CarPlay gets better in iOS 27.3 with convenient new upgrade - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 08:00:00 GMT
+
+3. この 32 ドルのワイヤレス CarPlay アダプターでクリスマスのロードトリップをもっと楽にしましょう - CNET
+   原題: Make Your Christmas Road Trips Easier With This $32 Wireless CarPlay Adapter - CNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 11:35:00 GMT
+
+4. Apple Maps vs Google Maps vs Waze on CarPlay: 究極の地図セットアップはどれですか? - もの
+   原題: Apple Maps vs Google Maps vs Waze on CarPlay: which is the ultimate map setup? - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 18:38:22 GMT
+
+5. 人気の新しい Twelve South AirFly Drive ワイヤレス CarPlay & Android Auto アダプターが史上最安値の 32 ドルに戻ってきました - 9to5Toys
+   原題: Popular new Twelve South AirFly Drive Wireless CarPlay & Android Auto Adapter now back at $32 all-time low - 9to5Toys
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 09:09:00 GMT
+
+
+[Android Auto]
+1. 誰かが Android Auto を一から再構築しているが、Google は関与していない - MakeUseOf
+   原題: Someone's rebuilding Android Auto from scratch and Google isn't involved - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 12:30:16 GMT
+
+2. 欠けている Android Auto 機能を修正する小さなオープンソース アプリを見つけました - How-To Geek
+   原題: I found a tiny open-source app that fixes a missing Android Auto feature - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 14:00:15 GMT
+
+3. Android Auto の正式展開に先立って、ここ数年で最大の再設計のロックを解除しましたが、驚くほど簡単でした - XDA
+   原題: I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy - XDA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 16:30:26 GMT
+
+4. Google、Android Auto にビデオ アプリを搭載した車を明らかに - 一部の有名人は欠落 - Digital Trends
+   原題: Google reveals which cars get video apps on Android Auto —and some big names are missing - Digital Trends
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 12:17:21 GMT
+
+5. Google Finally Reveals What Cars Get YouTube on Android Auto - autoevolution
+   原題: Google Finally Reveals What Cars Get YouTube on Android Auto - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 05:04:33 GMT
+
+
+[Arduino]
+1. エッジ AI が眼球の動きを通じてゲームを可能にする | Arduino ブログ - Howl.link
+   原題: Edge AI enables gaming through eyeball movement | Arduino Blog - Howl.link
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 13:36:13 GMT
+
+2. The UNO Q Gets the Cardputer Treatment - Hackster.io
+   原題: The UNO Q Gets the Cardputer Treatment - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 14:51:53 GMT
+
+3. The Cardputer gives the UNO Q a tiny keyboard, screen, and camera. - ザ・ヴァージ
+   原題: The Cardputer gives the UNO Q a tiny keyboard, screen, and camera. - The Verge
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 16:29:22 GMT
+
+4. 物理的およびデジタル的な相互作用を通じて Arduino を学習するための進歩的な拡張現実フレームワーク - Nature
+   原題: A progressive augmented reality framework for learning Arduino through physical and digital interaction - Nature
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 03 Aug 2026 07:00:00 GMT
+
+5. With the new VENTUNO Q board, Arduino hopes to make robotics development easier - The Robot Report
+   原題: With the new VENTUNO Q board, Arduino hopes to make robotics development easier - The Robot Report
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Sep 2026 07:00:00 GMT
