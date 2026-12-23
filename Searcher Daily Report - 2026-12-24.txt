@@ -1,0 +1,91 @@
+Searcher Daily Report
+Generated at: 2026-12-24 08:01:06
+Removed duplicates (today): 2
+Removed duplicates (7 days): 33
+
+[AI]
+1. GoogleのAIエージェントが到着しました。これらの 5 つのタスクを試してください。 - ニューヨーク・タイムズ紙
+   原題: Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 20:11:55 GMT
+
+2. 元学生が私をだまして、AI に関するニューヨーク タイムズの記事を掲載しました。彼は要点を外した - WIRED
+   原題: A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point - WIRED
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 10:30:00 GMT
+
+3. Monarch Money の新しい AI アシスタントは、2027 年にはさらに節約できる可能性がある - USA Today
+   原題: Monarch Money's new AI assistant could help you save more in 2027 - USA Today
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 21:37:00 GMT
+
+4. サム・アルトマン氏、新たな連邦政府機関の設立を提案、AIの安全性には「連邦政府の注意が必要」と語る - TechCrunch
+   原題: Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' - TechCrunch
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 22:19:38 GMT
+
+5. サム・アルトマン氏、AIの賢さの限界を定める連邦政府の提案 - The Information
+   原題: Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be - The Information
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 22:15:00 GMT
+
+
+[CarPlay]
+1. CarPlay で Gemini を使用する 3 つのクールな方法 - SlashGear
+   原題: 3 Cool Ways To Use Gemini On CarPlay - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 21:45:00 GMT
+
+2. Google Maps Rival が大規模アップデート、CarPlay が全ユーザーに無料に - autoevolution
+   原題: Google Maps Rival Gets Massive Update, Makes CarPlay Free for All Users - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 20:18:10 GMT
+
+3. 私たちは CarPlay のすべての AI アシスタントをテストしました - 1 つの方が明らかに優れており、おそらくどちらが優れているかに驚かれることはないでしょう - スタッフ
+   原題: We tested every AI assistant in CarPlay – one was clearly better and it probably won’t surprise you which one - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 22:51:16 GMT
+
+
+[Android Auto]
+1. Android Auto がついにウィジェットを取得 — これまでにわかっていること - Engadget
+   原題: Android Auto Is Finally Getting Widgets — Here's What We Know So Far - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 13:15:00 GMT
+
+2. Motorola が最近リリースした MA2 ワイヤレス Android Auto アダプターはすでに割引されています - 9to5Google
+   原題: Motorola’s recently released MA2 wireless Android Auto adapter is already discounted - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 19:40:00 GMT
+
+3. Motorola の GrapheneOS リリースではカメラや Android Auto の購入は不要 - Android Police
+   原題: Motorola's GrapheneOS release won't cost you the camera or Android Auto - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 16:10:38 GMT
+
+
+[Arduino]
+1. O Arduino ツリー、O Arduino ツリー - Hackster.io
+   原題: O Arduino Tree, O Arduino Tree - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 21:37:01 GMT
+
+2. ポケットに入る小さな PC: Cardputer は Arduino UNO Q にスクリーン、カメラ、独自の OS を装備 - Notebookcheck
+   原題: Tiny PC in your pocket: Cardputer equips the Arduino UNO Q with a screen, camera, and its own OS - Notebookcheck
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 12:17:00 GMT
+
+3. James Bruton のシミュレーションにより、これらの本物のロボットは効果的に戦えます。 Arduino ブログ - Howl.link
+   原題: James Bruton’s simulations let these real robots fight effectively | Arduino Blog - Howl.link
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 13:49:47 GMT
+
+4. M5Stack Cardputer が Arduino UNO Q をポケットサイズのコンピュータに変える - BigGo Finance
+   原題: M5Stack Cardputer Turns Arduino UNO Q Into a Pocket-Sized Computer - BigGo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 12:55:00 GMT
+
+5. Victoria Arduino がリナル​​ディ ユナルディのインドネシア カプセル コレクションでエスプレッソ マシンにオートクチュールをもたらす - Comunicaffe International
+   原題: Victoria Arduino brings haute couture to espresso machines with Rinaldy Yunardi’s Indonesian capsule collection - Comunicaffe International
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 22 Dec 2026 23:55:36 GMT
