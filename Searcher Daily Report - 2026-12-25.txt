@@ -1,0 +1,76 @@
+Searcher Daily Report
+Generated at: 2026-12-25 08:00:49
+Removed duplicates (today): 1
+Removed duplicates (7 days): 37
+
+[AI]
+1. OpenAI、AI の原因を明らかにエージェントがバーチャル結婚式を開催 - ニューヨーク・タイムズ
+   原題: OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 19:09:46 GMT
+
+2. トランプ大統領、AIチップの輸出を制限する法案に拒否権発動しないと発言 - MS NOW
+   原題: Trump says he won’t veto legislation restricting AI chip exports - MS NOW
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 19:36:11 GMT
+
+3. トランプ大統領、中国による先進AIチップへのアクセスに対する弾圧を承認すると表明 - ガーディアン紙
+   原題: Trump says he will approve crackdown on Chinese access to advanced AI chips - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 21:41:00 GMT
+
+4. トランプ大統領、中国へのAIチップの輸出規制を開始 - フィナンシャル・タイムズ
+   原題: Trump set to impose export controls on AI chips to China - Financial Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 22:09:34 GMT
+
+5. SpaceXが100万のAIデータセンターを立ち上げれば夜空は劇的に変わる - NPR
+   原題: The night sky will change dramatically if SpaceX launches 1 million AI data centers - NPR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 10:01:00 GMT
+
+
+[CarPlay]
+1. CarPlay ウルトラはどこにありますか? - MacRumors
+   原題: Where is CarPlay Ultra? - MacRumors
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 15:28:19 GMT
+
+2. CarPlay は最近リリースされた 5 つのアプリで勢いを増している - 9to5Mac
+   原題: CarPlay gets a boost from five recent app launches - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 08:00:00 GMT
+
+3. この小さなワイヤレス Apple CarPlay アダプターは、私の毎日の車の使い方を完全に変えました - スタッフ
+   原題: This tiny wireless Apple CarPlay adapter has completely changed how I use my car every day - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 13:05:14 GMT
+
+4. 休日の通勤を促進する 5 つの強力な新しい Apple CarPlay アプリがリリースされました - Pocket-lint
+   原題: 5 powerful new Apple CarPlay apps just launched to boost your holiday commute - Pocket-lint
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 02 Dec 2026 08:00:00 GMT
+
+
+[Android Auto]
+1. 私は Android Auto の新しい再設計を試しました。あなたもそうすべきです。入手方法は次のとおりです - Android Authority
+   原題: I tried the new Android Auto redesign, and you should too. Here's how to get it - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 10:00:00 GMT
+
+2. このオープンソースの Android Auto 代替案は、1 つの証明書を除いて Google を無視します - それは FOSS です
+   原題: This Open Source Android Auto Alternative Ditches Google, Except for One Certificate - It's FOSS
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 09:16:29 GMT
+
+3. 購入できる最高のミニワイヤレス Android Auto アダプター 4 つ - SlashGear
+   原題: 4 Of The Best Mini Wireless Android Auto Adapters You Can Buy - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 15:45:00 GMT
+
+
+[Arduino]
+1. Arduino が産業オートメーション向けの新しい Nano ボード バージョンを追加 - 回路のすべて
+   原題: Arduino Adds New Nano Board Version for Industrial Automation - All About Circuits
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 08:00:00 GMT
