@@ -1,0 +1,106 @@
+Searcher Daily Report
+Generated at: 2026-12-26 08:00:49
+Removed duplicates (today): 1
+Removed duplicates (7 days): 30
+
+[AI]
+1. AIによるサイバー攻撃は加速しています。プレイブックには見覚えがある - CNBC
+   原題: AI is accelerating cyberattacks. The playbook looks familiar - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 12:00:01 GMT
+
+2. 「ハッキングは民主化された」：銀行はAI支援攻撃の猛攻撃に直面 - フィナンシャル・タイムズ
+   原題: ‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks - Financial Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 05:03:35 GMT
+
+3. セキュリティ専門家、オーランドヘルスがサイバー攻撃に対処する中、企業はAIの脅威に対処する必要があると語る - WESH
+   原題: Security expert says companies need to address AI threat as Orlando Health handles cyberattack - WESH
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 21:25:00 GMT
+
+4. ローマ法王レオのクリスマスメッセージ：AIには「モーニングコール」が必要 - CNN
+   原題: Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 11:18:12 GMT
+
+5. レオ教皇、クリスマスにAIと世界戦争を巡る「警鐘」を発 - ロイター
+   原題: Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 21:18:05 GMT
+
+
+[CarPlay]
+1. CarPlay はクロードを使用して 2015 ヒュンダイ サンタフェでアクティベートされました。どのくらい高価ですか? - 自動進化
+   原題: CarPlay Activated on 2015 Hyundai Santa Fe Using Claude, How Expensive Is Too Expensive? - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 13:09:30 GMT
+
+2. レーダーと予報を備えた CarPlay 用の 8 つの天気アプリ - 9to5Mac
+   原題: 8 weather apps for CarPlay with radar and forecasts - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 17 Dec 2026 16:02:00 GMT
+
+3. AAWireless の新しい Android Auto および CarPlay アダプターは小型で、69.99 ドルで入手可能 - 9to5Google
+   原題: AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99 - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 08:00:00 GMT
+
+4. 初日から変更すべき 5 つの Apple CarPlay 設定 - BGR
+   原題: 5 Apple CarPlay Settings You Should Change On Day One - BGR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 18:17:00 GMT
+
+5. 私が毎日使う CarPlay アプリ トップ 7 (あなたもそうすべきです) - スタッフ
+   原題: The top 7 CarPlay apps I use every day (and you should too) - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 08:00:00 GMT
+
+
+[Android Auto]
+1. Android Auto の回避策により、より多くの車に YouTube アプリが搭載されるようになりました [ギャラリー] - 9to5Google
+   原題: Android Auto workaround brings the YouTube app to more cars [Gallery] - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 16:30:00 GMT
+
+2. Waze と他のナビゲーション アプリが新しい Android Auto でどのように見えるか - How-To Geek
+   原題: Here’s how Waze and other navigation apps look in the new Android Auto - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 18:00:14 GMT
+
+3. Android Auto EV 旅行計画: 350 以上のモデル、16 ブランド - shattered.io
+   原題: Android Auto EV Trip Planning: 350+ Models, 16 Brands - shattered.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 08:38:34 GMT
+
+4. Android Auto の再設計がついに展開され、新しいナビゲーション マップ、外観、アプリの配置が追加されました - 実際に試してみる方法は次のとおりです - t3.com
+   原題: Android Auto redesign finally rolls out with new navigation maps, look and app placements – here's how to try it for yourself - t3.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 14 Dec 2026 08:00:00 GMT
+
+
+[Arduino]
+1. ReRAM から Arduino モジュールまで: 2026 年に最も閲覧されたニュース ストーリー - 回路のすべて
+   原題: From ReRAM to Arduino Modules: Your 2026 Most Viewed News Stories - All About Circuits
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 08:00:00 GMT
+
+2. より良い Uno を構築する - Hackster.io
+   原題: Building a Better Uno - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 16:42:17 GMT
+
+3. Arduino® UNO™ Q Board でのローカル LLM の実行: 実践ガイド - EE Times
+   原題: Running Local LLMs on the Arduino® UNO™ Q Board: a Practical Guide - EE Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 08:00:00 GMT
+
+4. 36 ドルの Arduino UNO UWB Shield は UNO Q SBC に屋内測位を追加します - CNX ソフトウェア
+   原題: $36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC - CNX Software
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 04:22:45 GMT
+
+5. Arduino を使用してホリデー ライトを作成し、クリスマス チューンを演奏する - デザイン ニュース
+   原題: Use Arduino to Create Holiday Lights and Play Christmas Tunes - Design News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 05:37:05 GMT
