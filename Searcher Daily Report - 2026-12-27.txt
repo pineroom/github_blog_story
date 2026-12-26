@@ -1,0 +1,81 @@
+Searcher Daily Report
+Generated at: 2026-12-27 08:00:44
+Removed duplicates (today): 0
+Removed duplicates (7 days): 37
+
+[AI]
+1. AI によって芸術の学位が失われるのではないかと心配するなら、中国で起きていることを憎むことになる - CNN
+   原題: If you fear AI will kill arts degrees, you’ll hate what’s happening in China - CNN
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 05:05:44 GMT
+
+2. 米国のチップ取り締まりはA.I.の分野で時間を稼ぐ可能性がある中国との競争 - ニューヨーク・タイムズ
+   原題: U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 15:49:03 GMT
+
+3. 中国、AI訓練支援のためデータ規制を加速、CCTV報道 - Bloomberg.com
+   原題: China to Speed Up Data Rules to Back AI Training, CCTV Reports - Bloomberg.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 03:58:00 GMT
+
+4. AI エージェントがあなたのために機能していない - The Atlantic
+   原題: Your AI Agent Isn’t Working for You - The Atlantic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 12:00:00 GMT
+
+5. 北朝鮮の暗号通貨ハッキングはAIとソーシャルエンジニアリングを利用していると報じられている - TechCrunch
+   原題: North Korean crypto hacks are reportedly powered by AI and social engineering - TechCrunch
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 21:30:32 GMT
+
+
+[CarPlay]
+1. CarPlay で ChatGPT を使用するのは素晴らしいことですが、いくつかの制限もあります - Engadget
+   原題: Using ChatGPT In CarPlay Is Great, But There Are Some Limitations - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 16:00:00 GMT
+
+2. 2 つの新しい Android Auto および CarPlay アダプターに Wi-Fi 6 が搭載 – 小型で 70 ドル未満 - ZDNET
+   原題: Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70 - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 09 Dec 2026 08:00:00 GMT
+
+
+[Android Auto]
+1. Android Auto で使えたらいいなと思うアプリ 6 選 - Engadget
+   原題: 6 Apps We Wish We Could Use With Android Auto - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 18:15:00 GMT
+
+2. これら 3 つのオフライン Android Auto アプリは、信号が失われたときのロードトリップを救ってくれました - Android Police
+   原題: These 3 offline Android Auto apps saved my road trip when I lost signal - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 18:00:10 GMT
+
+3. これが Android Auto の真の再設計です - autoevolution
+   原題: This Is the Android Auto Redesign in All Its Glory - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 12:58:18 GMT
+
+4. Android Auto の新しいウィジェットが（車両に関係なく）機能しない理由 - SlashGear
+   原題: Why Android Auto's New Widgets May Not Work For You (Regardless Of Vehicle) - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 14:15:00 GMT
+
+5. Android Auto の新しいウィジェットが（車両に関係なく）機能しない理由 - Yahoo Autos
+   原題: Why Android Auto's New Widgets May Not Work For You (Regardless Of Vehicle) - Yahoo Autos
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 14:15:00 GMT
+
+
+[Arduino]
+1. M5Stack Cardputer が Linux を実行する Arduino UNO Q と 46 キー キーボードを組み合わせる - freeyork
+   原題: M5Stack Cardputer Pairs Linux-Running Arduino UNO Q With a 46-Key Keyboard - freeyork
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 04:21:59 GMT
+
+2. キャンピングカーのナイトライトで夕日の雰囲気を味わう - ハッカデイ
+   原題: Sunset Vibes With A Camper Van Night Light - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 06:00:00 GMT
