@@ -1,0 +1,96 @@
+Searcher Daily Report
+Generated at: 2026-12-28 08:01:01
+Removed duplicates (today): 1
+Removed duplicates (7 days): 32
+
+[AI]
+1. AI債務保険コストが記録的な水準に急増 - フィナンシャル・タイムズ
+   原題: AI debt insurance cost surges to record level - Financial Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 17:00:00 GMT
+
+2. やめてもいいですか？ AI の黙示録を怠惰で打ち破るマニフェスト - ガーディアン
+   原題: Can we just not? A manifesto on defeating the AI apocalypse with laziness - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 14:02:00 GMT
+
+3. トランプ大統領、AIチップの輸出に厳しい制限を設ける法案には署名しないと表明 - BBC
+   原題: Trump says he will not sign bill that puts tight limits on AI chip exports - BBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 21:55:02 GMT
+
+4. ジェンセン・ファン氏: Nvidia は「フロンティア AI モデル企業」になる予定です。最大の顧客とされるSpaceXがライバルとなる - Yahoo Finance
+   原題: Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 15:51:26 GMT
+
+5. ジェンスン・フアン氏、サイバーセキュリティの脅威が増大する中、私たちの安全を守るためにAIモデルは「実質的に無料」である必要があると語る - Yahoo Finance
+   原題: Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount - Yahoo Finance
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 22:30:05 GMT
+
+
+[CarPlay]
+1. Android Auto と Apple CarPlay に 5 つの日常タスクに挑戦しました。そのうちの 1 つは目立っていました - Android Police
+   原題: I challenged Android Auto and Apple CarPlay with 5 everyday tasks; one stood out - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 11:00:10 GMT
+
+2. Genius、2011年にGoogleマップのナビゲーションをモノクロ画面に VW Passat B7 - autoevolution
+   原題: Genius Brings Google Maps Navigation to Monochrome Screen in 2011 VW Passat B7 - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 09:17:34 GMT
+
+3. Apple CarPlay ユーザーは Grok Bot を動作させることができるようになりました - AppleInsider
+   原題: Apple CarPlay users can now put Grok Bot to work - AppleInsider
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 08:00:00 GMT
+
+4. Rivian R2 の運転中に CarPlay を見逃さなかった理由 - Ars Technica
+   原題: Why I didn’t miss CarPlay while driving the Rivian R2 - Ars Technica
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 11 Dec 2026 08:00:00 GMT
+
+5. CarPlay の自動接続にうんざりしていませんか?永久にシャットダウンする方法 - AOL.com
+   原題: Sick Of CarPlay Auto-Connecting? Here's How To Shut It Down For Good - AOL.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 12:35:00 GMT
+
+
+[Android Auto]
+1. Android Auto を手動でアップデートする方法 (およびそうする理由) - SlashGear
+   原題: How To Manually Update Android Auto (And Why You Might Want To) - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 22:15:00 GMT
+
+2. ドライバーが USB ケーブルを手放すのに役立つ 4 つのガジェット - BGR
+   原題: 4 Gadgets That Can Help Drivers Ditch Their USB Cables - BGR
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 26 Dec 2026 15:47:00 GMT
+
+3. ドライブを台無しにしていた Android Auto の問題 4 つを修正しました - How-To Geek
+   原題: I fixed 4 Android Auto problems that were ruining my drives - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 14:00:15 GMT
+
+4. Android Auto が切断され続けますか?間違っている可能性のあるものは次のとおりです - Motor1.com
+   原題: Android Auto Keeps Disconnecting? Here's What Might Be Wrong - Motor1.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 16:36:37 GMT
+
+
+[Arduino]
+1. ハッキングはいつでも流行っている - Hackster.io
+   原題: Hacking Is Always in Fashion - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 21:52:50 GMT
+
+2. Arduino、ESP32、Python を使用したアニメーション OLED ロボットの目 - Adafruit
+   原題: Animated OLED robot eyes with Arduino, ESP32 & Python - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 20:09:28 GMT
+
+3. M5Stack Cardputer for UNO Q turns Arduino board into a handheld Linux computer - LinuxGizmos.com
+   原題: M5Stack Cardputer for UNO Q turns Arduino board into a handheld Linux computer - LinuxGizmos.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 20 Dec 2026 01:16:59 GMT
