@@ -1,0 +1,86 @@
+Searcher Daily Report
+Generated at: 2026-12-29 08:00:53
+Removed duplicates (today): 0
+Removed duplicates (7 days): 36
+
+[AI]
+1. AI は金融会社にとってサイバー リスクを増大させますが、消費者にとってそれは何を意味するのでしょうか? - ロイター
+   原題: As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 13:17:07 GMT
+
+2. 中国の決済会社50社以上がAIによるハッキング被害、財新が報じ - ロイター
+   原題: AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 00:35:21 GMT
+
+3. 2026 年は AI がセキュリティを永遠に変えた年 - Ars Technica
+   原題: 2026 was the year that AI changed security forever - Ars Technica
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 13:00:38 GMT
+
+4. 受信トレイを AI に引き渡す準備ができました - The Verge
+   原題: I’m ready to hand my inbox over to AI - The Verge
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 13:00:00 GMT
+
+5. トランプ大統領、AIに署名しないと発言チップ・ビル - ニューヨーク・タイムズ
+   原題: Trump Says He Will Not Sign A.I. Chip Bill - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 00:49:46 GMT
+
+
+[CarPlay]
+1. Apple CarPlay Ultraで2027年に参入する自動車ブランドは1つだけ - SlashGear
+   原題: Only One Car Brand Is Entering 2027 With Apple CarPlay Ultra - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 20:15:00 GMT
+
+2. 無料のハックで古い BMW にワイヤレス CarPlay を提供 - Notebookcheck
+   原題: Free hack gives older BMWs wireless CarPlay - Notebookcheck
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 06:59:00 GMT
+
+3. 予算に応じて最適なワイヤレス CarPlay アダプター 7 つ - ガジェット レビュー
+   原題: 7 of the Best Wireless CarPlay Adapters for Any Budget - Gadget Review
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 19:00:00 GMT
+
+4. CarPlay Ultra Delay により、ディーラー向けの標準 CarPlay を継続利用可能 - CEoutlook
+   原題: CarPlay Ultra Delay Keeps Standard CarPlay in Play for Dealers - CEoutlook
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 23:05:00 GMT
+
+
+[Android Auto]
+1. この無料のオープンソース Android Auto アプリは、Android タブレットを電話不要のデスク ディスプレイに変えます - Android Police
+   原題: This free open source Android Auto app turns my Android tablet into a phone-free desk display - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sun, 27 Dec 2026 18:00:10 GMT
+
+2. 古い Android タブレットをワイヤレス Android Auto 画面に変えたら、古いフォードに最新のダッシュボードが与えられました - MakeUseOf
+   原題: I turned an old Android tablet into a wireless Android Auto screen, and it gave my old Ford a modern dashboard - MakeUseOf
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 12:30:16 GMT
+
+3. この巧妙な AAWireless トリックにより、サポートされていない Android Auto 車に YouTube が利用できるようになります - Android Authority
+   原題: This clever AAWireless trick brings YouTube to unsupported Android Auto cars - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 02:34:00 GMT
+
+4. これら 5 つの Android Auto アプリで外出先での生活が楽になります - ZDNET
+   原題: These 5 Android Auto apps make my life easier on the road - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 20:31:22 GMT
+
+
+[Arduino]
+1. VL53L9CX 3D LiDAR dToF センサー用の Arduino ライブラリ - Adafruit
+   原題: An Arduino library for the VL53L9CX 3D LiDAR dToF sensor - Adafruit
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 28 Dec 2026 16:25:59 GMT
+
+2. Arduino UNO UWB Shieldでトラッキングが追加 - アプリ開発者マガジン
+   原題: Arduino UNO UWB Shield Adds Tracking - App Developer Magazine
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 18:30:21 GMT
