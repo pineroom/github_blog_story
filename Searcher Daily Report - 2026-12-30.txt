@@ -1,0 +1,86 @@
+Searcher Daily Report
+Generated at: 2026-12-30 08:00:47
+Removed duplicates (today): 1
+Removed duplicates (7 days): 33
+
+[AI]
+1. プライベート リトリートでは、Meta A.I.長官は人間を「知恵遅れ」と呼び、AIは取って代わるだろう - ニューヨーク・タイムズ
+   原題: At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 20:42:51 GMT
+
+2. MetaのAI責任者は人間を「愚か」と呼び、人間が働かないポストAI社会を予測 - The Verge
+   原題: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work - The Verge
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 22:44:41 GMT
+
+3. メタAI責任者、個人的な合宿で人間を「とても愚か」でAIが取って代わるだろうと発言 - シアトル・タイムズ
+   原題: At private retreat, Meta AI chief called humans ‘so stupid’ whom AI will supplant - The Seattle Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 22:24:20 GMT
+
+4. デビュー年に複数の文学賞を受賞したオーストラリアの作家、生成AIの大規模使用で告発 - ガーディアン
+   原題: Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI - The Guardian
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 22:11:00 GMT
+
+5. 低炭素団体が AI の地下次元にスポットライトを当てる NVIDIA 特集ミキサーを主催 - デトロイト ニュース
+   原題: Low-Carbon Organization Hosts NVIDIA-Featured Mixer Spotlighting AI’s Subsurface Dimension - The Detroit News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 22:47:03 GMT
+
+
+[CarPlay]
+1. Apple CarPlayが一部の地域で利用できなくなる本当の理由はこれだ - Engadget
+   原題: Here's The Real Reason Why Apple CarPlay Cuts Out In Some Areas - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 16:45:00 GMT
+
+2. BMW オーナー歓喜: このプロジェクトにより、工場出荷時にインストールされた NBT で CarPlay が可能になります - autoevolution
+   原題: BMW Owners Rejoice: This Project Enables CarPlay on Factory-Installed NBT - autoevolution
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 08:43:30 GMT
+
+3. CarPlay 画面に不具合が生じる一般的な理由 - Engadget
+   原題: Common Reasons Your CarPlay Screen Is Glitching - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 14:15:00 GMT
+
+4. 2027 年の CarPlay と CarPlay Ultra に期待できること – そして私が車を買うのを待てない理由 - スタッフ
+   原題: What to expect from CarPlay and CarPlay Ultra in 2027 – and why I wouldn't wait to buy a car - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 19:38:00 GMT
+
+5. Twelve South AirFly Drive ワイヤレス CarPlay & Android Auto アダプターが 29 ドルから開始 - 9to5Toys
+   原題: Twelve South AirFly Drive Wireless CarPlay & Android Auto Adapter now starts from $29 - 9to5Toys
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 14:49:00 GMT
+
+
+[Android Auto]
+1. 長い車の待ち時間を短く感じるためにサイドローディングする価値のある 5 つの Android Auto アプリ - Android Police
+   原題: 5 Android Auto apps worth sideloading to make longer car waits feel shorter - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 11:00:17 GMT
+
+2. Android Auto はベータ版で Dolby Atmos を追加しますが、車はステレオで再生される可能性があります - Softonic
+   原題: Android Auto adds Dolby Atmos in beta, but your car may play stereo - Softonic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 11:58:13 GMT
+
+3. 私は 2002 年に所有していたカーラジオを Android Auto ヘッドユニットに交換しました。新しい車は時代遅れに感じられるようになった - Android Police
+   原題: I swapped my 2002 car's radio for an Android Auto head unit; newer cars now feel outdated - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 18:00:18 GMT
+
+
+[Arduino]
+1. Learn Arduino with this comprehensive kit - TechRepublic
+   原題: Learn Arduino with this comprehensive kit - TechRepublic
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 00:47:33 GMT
+
+2. AI と Arduino でジープ ECU を読み取る - Hackaday
+   原題: Reading Jeep ECUs With AI And Arduino - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 30 Nov 2026 08:00:00 GMT
