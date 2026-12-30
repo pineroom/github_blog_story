@@ -1,0 +1,96 @@
+Searcher Daily Report
+Generated at: 2026-12-31 08:01:47
+Removed duplicates (today): 0
+Removed duplicates (7 days): 35
+
+[AI]
+1. イーロン・マスクはAnthropicのA.I.をどのようにコピーしたかそして捕まった - ニューヨーク・タイムズ
+   原題: How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 18:35:08 GMT
+
+2. マスク氏、「データ汚染」論争でスペースXとテスラのアンスロピック社を切り離したと発言 - ロイター
+   原題: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 19:48:36 GMT
+
+3. SpaceXがクロードの訓練にAnthropicのAIを密かに使用、NYTが報じ - ギズモード
+   原題: SpaceX Secretly Used Anthropic's AI to Train Claude, NYT Reports - Gizmodo
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 22:49:32 GMT
+
+4. ハッカーがクリスマス侵入でジェミニ4のAIコードを盗んだとGoogleが発表 - APニュース
+   原題: Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 19:17:00 GMT
+
+5. Google、ハッカーが同社の最先端AIモデルからコードを盗んだと発表 - CBSニュース
+   原題: Google says hackers stole code from its most advanced AI models - CBS News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 21:45:00 GMT
+
+
+[CarPlay]
+1. iOS 27.3 では CarPlay が便利な新しいアップグレードでさらに改善 - 9to5Mac
+   原題: CarPlay gets better in iOS 27.3 with convenient new upgrade - 9to5Mac
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 10 Dec 2026 08:00:00 GMT
+
+2. スクリーンミラーリングが Teslas に登場: 可能性を検討 - Tesla アプリではない
+   原題: Screen Mirroring Is Coming to Teslas: A Look at the Possibilities - Not a Tesla App
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 08:00:00 GMT
+
+3. Apple CarPlayの使用中にスピードカメラの警告を受け取ることができます - 方法は次のとおりです - SlashGear
+   原題: You Can Get Speed Camera Warnings While Using Apple CarPlay - Here's How - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 02:45:00 GMT
+
+4. Apple CarPlay があなたについて実際に知っていること – レンタカーを返却する前に何を削除する必要があるか - スタッフ
+   原題: What Apple CarPlay really knows about you – and what to delete before handing back a hire car - Stuff
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 06:00:00 GMT
+
+
+[Android Auto]
+1. 2027 年が始まる前に行うべき 4 つの Android Auto の重要な調整 - Android Police
+   原題: 4 essential Android Auto tweaks to make before 2027 starts - Android Police
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 16:00:18 GMT
+
+2. 長年の Android Auto ユーザーとして最初に変更したい 3 つの AAWireless 設定 - ZDNET
+   原題: 3 AAWireless settings I’d change first – as a longtime Android Auto user - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 15:23:59 GMT
+
+3. Android Auto Has A 'Secret' Menu – Here's What It Can Do - SlashGear
+   原題: Android Auto Has A 'Secret' Menu – Here's What It Can Do - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 29 Dec 2026 01:45:00 GMT
+
+
+[Arduino]
+1. WV 4-H コードキャンプ: Python、Arduino を学ぶ 2 月 19 ～ 21 日 — ウェストン民主党 - WV ニュース
+   原題: WV 4-H Code Camp: Learn Python, Arduino Feb. 19-21 — The Weston Democrat - WV News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 16:42:58 GMT
+
+2. すべてのArduino初心者キットに必須の5つのツール - SlashGear
+   原題: 5 Must-Have Tools For Every Arduino Beginner's Kit - SlashGear
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 08:00:00 GMT
+
+3. スーパーマリオブラザーズの不具合により、ハッカーはNESの2KBのRAMで1.7KBのニューラルネットワークを実行できるようになる - TechSpot
+   原題: Super Mario Bros. glitch lets hackers run a 1.7KB neural network in the NES's 2KB of RAM - TechSpot
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 30 Dec 2026 15:20:00 GMT
+
+4. Arduinoの大型化が限界に達: Arduino VENTUNO Qがお試し価格終了で100ドル値上がり - Hackster.io
+   原題: Arduino's Largesse Hits Its Limit: Arduino VENTUNO Q Jumps by $100 as Introductory Pricing Ends - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 20 Oct 2026 11:10:55 GMT
+
+5. 物理的およびデジタル的な相互作用を通じて Arduino を学習するための進歩的な拡張現実フレームワーク - Nature
+   原題: A progressive augmented reality framework for learning Arduino through physical and digital interaction - Nature
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Mon, 03 Aug 2026 07:00:00 GMT
