@@ -1,0 +1,76 @@
+Searcher Daily Report
+Generated at: 2027-01-01 08:00:56
+Removed duplicates (today): 2
+Removed duplicates (7 days): 41
+
+[AI]
+1. Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. - The New York Times
+   原題: Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 10:01:21 GMT
+
+2. Predictions 2027: Musk Will Give Up on Frontier AI - The Information
+   原題: Predictions 2027: Musk Will Give Up on Frontier AI - The Information
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 14:05:58 GMT
+
+3. Exclusive | FAA Inks Deal for Stake in AI Technology Contractor - WSJ
+   原題: Exclusive | FAA Inks Deal for Stake in AI Technology Contractor - WSJ
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 19:00:00 GMT
+
+4. FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC
+   原題: FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 21:14:28 GMT
+
+5. FAA strikes deal for ownership stake in air traffic AI company - Politico
+   原題: FAA strikes deal for ownership stake in air traffic AI company - Politico
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 21:36:00 GMT
+
+
+[CarPlay]
+1. Bring your older car into the modern age for just $75 - Mashable
+   原題: Bring your older car into the modern age for just $75 - Mashable
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 10:00:00 GMT
+
+2. This wireless Android Auto adapter is the most-purchased of the year - and it supports CarPlay - ZDNET
+   原題: This wireless Android Auto adapter is the most-purchased of the year - and it supports CarPlay - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 11:00:05 GMT
+
+3. Where is CarPlay Ultra? - MacRumors
+   原題: Where is CarPlay Ultra? - MacRumors
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 16 Dec 2026 08:00:00 GMT
+
+
+[Android Auto]
+1. These 10 car gadgets are road trip ready (and they’re expert-approved) - ZDNET
+   原題: These 10 car gadgets are road trip ready (and they’re expert-approved) - ZDNET
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 12:00:09 GMT
+
+2. I ran Android Auto's redesign on 3 screen shapes: Here’s how it adapts - How-To Geek
+   原題: I ran Android Auto's redesign on 3 screen shapes: Here’s how it adapts - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 18:00:20 GMT
+
+3. Android Auto adds YouTube streaming to select vehicles, updates list of compatible automakers - Car Dealership Guy News
+   原題: Android Auto adds YouTube streaming to select vehicles, updates list of compatible automakers - Car Dealership Guy News
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 08:03:19 GMT
+
+
+[Arduino]
+1. LUMA: a consent-first desk companion - Hackster.io
+   原題: LUMA: a consent-first desk companion - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 17:39:05 GMT
+
+2. Tiny BASIC For Arduino Goes To ‘Hello World’ In A Flash - Hackaday
+   原題: Tiny BASIC For Arduino Goes To ‘Hello World’ In A Flash - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 15 Dec 2026 08:00:00 GMT
