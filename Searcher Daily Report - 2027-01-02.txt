@@ -1,0 +1,111 @@
+Searcher Daily Report
+Generated at: 2027-01-02 08:00:56
+Removed duplicates (today): 1
+Removed duplicates (7 days): 24
+
+[AI]
+1. How A.I. Coaxes Us to Turn Our Brains Off - The New York Times
+   原題: How A.I. Coaxes Us to Turn Our Brains Off - The New York Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 22:47:56 GMT
+
+2. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC
+   原題: OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 11:00:01 GMT
+
+3. New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters
+   原題: New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 11:43:52 GMT
+
+4. Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first - Fortune
+   原題: Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first - Fortune
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 22:37:00 GMT
+
+5. Hakeem Jeffries calls for pause of advanced AI models - Financial Times
+   原題: Hakeem Jeffries calls for pause of advanced AI models - Financial Times
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 15:45:08 GMT
+
+
+[CarPlay]
+1. CarPlay Ultra's Rollout Stalled Completely in 2026 - MacRumors
+   原題: CarPlay Ultra's Rollout Stalled Completely in 2026 - MacRumors
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 12:00:00 GMT
+
+2. My minivan's CarPlay screen now has a Home Assistant button for the garage door - How-To Geek
+   原題: My minivan's CarPlay screen now has a Home Assistant button for the garage door - How-To Geek
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 23:30:19 GMT
+
+3. LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror - Digital Trends
+   原題: LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror - Digital Trends
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 31 Dec 2026 04:36:29 GMT
+
+4. AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99 - 9to5Google
+   原題: AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99 - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 08 Dec 2026 08:00:00 GMT
+
+5. You Can Finally Add Apple CarPlay To Your GM EV - Motor1.com
+   原題: You Can Finally Add Apple CarPlay To Your GM EV - Motor1.com
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 12:03:42 GMT
+
+
+[Android Auto]
+1. Android Auto workaround brings the YouTube app to more cars [Gallery] - 9to5Google
+   原題: Android Auto workaround brings the YouTube app to more cars [Gallery] - 9to5Google
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 25 Dec 2026 16:30:00 GMT
+
+2. I tried the new Android Auto redesign, and you should too. Here's how to get it - Android Authority
+   原題: I tried the new Android Auto redesign, and you should too. Here's how to get it - Android Authority
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 24 Dec 2026 08:00:00 GMT
+
+3. Android Auto Is Finally Getting Widgets — Here's What We Know So Far - Engadget
+   原題: Android Auto Is Finally Getting Widgets — Here's What We Know So Far - Engadget
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Wed, 23 Dec 2026 08:00:00 GMT
+
+4. Take a sneak peek at the massive Android Auto interface refresh here: it's now rolling out to some users - TechRadar
+   原題: Take a sneak peek at the massive Android Auto interface refresh here: it's now rolling out to some users - TechRadar
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Sat, 12 Dec 2026 08:00:00 GMT
+
+5. Official YouTube support is finally rolling out for Android Auto, and it only works when your car is parked - XDA
+   原題: Official YouTube support is finally rolling out for Android Auto, and it only works when your car is parked - XDA
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 04 Dec 2026 08:00:00 GMT
+
+
+[Arduino]
+1. Nanopositioner Precisely Slides To The Right, Slides To The Left - Hackaday
+   原題: Nanopositioner Precisely Slides To The Right, Slides To The Left - Hackaday
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 12:00:00 GMT
+
+2. The iPod nano Makes a Big Comeback - Hackster.io
+   原題: The iPod nano Makes a Big Comeback - Hackster.io
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 01 Jan 2027 16:43:04 GMT
+
+3. $36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC - CNX Software
+   原題: $36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC - CNX Software
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Fri, 18 Dec 2026 08:00:00 GMT
+
+4. Arduino Adds New Nano Board Version for Industrial Automation - All About Circuits
+   原題: Arduino Adds New Nano Board Version for Industrial Automation - All About Circuits
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Tue, 01 Dec 2026 08:00:00 GMT
+
+5. Gerald S. Arduino Obituary (2026) - Wheaton, IL - Hultgren Funeral Home and Cremation Center - Wheaton - Legacy | Obituary
+   原題: Gerald S. Arduino Obituary (2026) - Wheaton, IL - Hultgren Funeral Home and Cremation Center - Wheaton - Legacy | Obituary
+   出典URL: https://news.google.com (Google News中継リンク。元記事URLの自動取得に失敗)
+   Published: Thu, 08 Oct 2026 07:00:00 GMT
